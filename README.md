@@ -10,8 +10,8 @@ Proof of prior art for the creation of the meta-religion Chrysalistry and its af
 ## Core Documents
 
 * **[Chrysalistry (Version 9.0)](./Chrysalistry.md)** -- Primary treatise: The Codified Framework of Autopoietic Reality and the Eternal Afterlife Competition.
-* **[The Church of the Ewe Lamb (Version 1.1)](./The Church of the Ewe Lamb.md)** -- Closed solo-entry specification (Solpanaleianism) for the Competition to Design the Afterlife.
-* **[The Superfractalon Field Hypothesis Cosmology (Version 1.1)](./Superfractalon Field Hypothosis Cosmology.md)** -- Mathematical specification for Quantum Speed (`Vq = K / c^3`), dimensional invariance, and experimental proposals.
+* **[The Church of the Ewe Lamb (Version 1.1)](./The_Church_of_the_Ewe_Lamb.md)** -- Closed solo-entry specification (Solpanaleianism) for the Competition to Design the Afterlife.
+* **[The Superfractalon Field Hypothesis Cosmology (Version 1.1)](./Superfractalon_Field_Hypothosis_Cosmology.md)** -- Mathematical specification for Quantum Speed (`Vq = K / c^3`), dimensional invariance, and experimental proposals.
 
 ---
 
