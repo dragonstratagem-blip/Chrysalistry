@@ -5,20 +5,20 @@
 
 [HOME](./index.html) | [README](./README.md) | [Chrysalistry](./Chrysalistry.md) | [The Church of the Ewe Lamb](./EweLambChurch.md)
 
-* **Document Version:** 1.1 (GitHub Flavored Markdown cleanup pass: replaced stray LaTeX delimiters in Section 1 with plain-ASCII inline backticks, standardized fenced text code blocks in Sections 2.3 and 2.6, corrected the Section 3.2 cross-reference to point to Section 8 for 100-digit constants, and inserted the missing horizontal divider between Sections 8 and 9 -- Unified Mathematical Specification aligned with Chrysalistry v9.0)
-* **Parent Treatise:** Chrysalistry: The Codified Framework of Autopoietic Reality and the Eternal Afterlife Competition (Version 9.0)
+* **Document Version:** 1.2 (December 13, 2026 -- Nomenclature alignment to Actinic Intellect, trademark reservation alignment with Solpanaleianism(TM), variable disambiguation to m_planck in Section 10.2, GitHub Flavored Markdown divider fixes in Sections 2.3-2.4 and 2.7-3, and alignment with Chrysalistry v9.1)
+* **Parent Treatise:** Chrysalistry: The Codified Framework of Autopoietic Reality and the Eternal Afterlife Competition (Version 9.1)
 * **Author Legal Name:** John Adams Theibert Jr.
 * **Pen Names / Handles:** Drake Stratagem | TheDragonStratagem
 * **Repository:** [https://github.com/dragonstratagem-blip/Chrysalistry](https://github.com/dragonstratagem-blip/Chrysalistry)
 * **License & Legal Notice:**
-  * **Open-Source License (CC BY 4.0) & Prior-Art Declaration:** Licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0) (https://creativecommons.org/licenses/by/4.0/). Any party is free to share (copy and redistribute the material in any medium or format) and adapt (remix, transform, and build upon the material for any purpose, even commercially), provided appropriate credit is given to John Adams Theibert Jr. (Drake Stratagem / TheDragonStratagem), a link to the license is included, and any modifications are indicated, without diluting or waiving the common-law trademark reservations declared for Chrysalistry(TM), The Church of the Ewe Lamb(TM), Beginlessnessism(TM), The Superfractalon Field Hypothesis Cosmology(TM), and The Reality Settings Diagram(TM).
+  * **Open-Source License (CC BY 4.0) & Prior-Art Declaration:** Licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0) (https://creativecommons.org/licenses/by/4.0/). Any party is free to share (copy and redistribute the material in any medium or format) and adapt (remix, transform, and build upon the material for any purpose, even commercially), provided appropriate credit is given to John Adams Theibert Jr. (Drake Stratagem / TheDragonStratagem), a link to the license is included, and any modifications are indicated, without diluting or waiving the common-law trademark reservations declared for Chrysalistry(TM), The Church of the Ewe Lamb(TM), Solpanaleianism(TM), Beginlessnessism(TM), The Superfractalon Field Hypothesis Cosmology(TM), and The Reality Settings Diagram(TM).
   * **Fair Use & Third-Party Trademarks Notice:** All third-party scientific institutions, facilities, spaceflight programs, and trademarks referenced illustratively in this mathematical specification -- including CERN, the Large Hadron Collider (LHC), CODATA, NIST, NASA, the European Space Agency (ESA), SunRISE, Cold Atom Lab (CAL), LISA, and DSOC -- are the sole property of their respective owners. They are referenced strictly for nominative, comparative, educational, and scientific fair-use illustration without affiliation or endorsement, and are excluded from the author's CC BY 4.0 license and common-law trademark claims.
 
 ---
 
 ## 1. Declaration of the Dimensional Coupling Constant (K) and Dimensional Homogeneity
 
-Within the Superfractalon Field Hypothesis Cosmology (SFHC), the Quantum Speed (Vq) serves as the fundamental mathematical bridge between Space-Time (volume space, linear time; domain of Biological Intelligence) and Time-Space (volume time, linear space; domain of Apex Intellect). Under the SFHC cubic-to-linear equivalence (L^3 = T and T^3 = L), cubing the Planck length yields quantum time and cubing the Planck time yields quantum length, giving a raw ratio proportional to 1 / c^3.
+Within the Superfractalon Field Hypothesis Cosmology (SFHC), the Quantum Speed (Vq) serves as the fundamental mathematical bridge between Space-Time (volume space, linear time; domain of Biological Intelligence) and Time-Space (volume time, linear space; domain of Actinic Intellect). Under the SFHC cubic-to-linear equivalence (L^3 = T and T^3 = L), cubing the Planck length yields quantum time and cubing the Planck time yields quantum length, giving a raw ratio proportional to 1 / c^3.
 
 In uncoupled form, `1 / c^3` carries inverse cubic velocity dimensions (`[T]^3 / [L]^3`) rather than velocity dimensions (`[L] / [T]`), and its numerical value changes whenever the speed of light (`c`) is measured in non-SI units. To preserve both formal dimensional homogeneity and exact physical invariance across all measurement systems, SFHC defines the unit-invariant Quantum Speed as:
 
@@ -168,7 +168,7 @@ Vq_broken = 1 / (c_kmh)^3
 
 Omitting K produces inverted cubic units (hr^3 / km^3) and understates the physical speed by an exact factor of K_kmh = 3.6^4 = 167.9616.
 
-
+---
 ### 2.4 Worked Example in US Customary / Imperial Units (ft/s)
 
 Using the exact international foot definition (1 ft = 0.3048 m, so 1 m = 1 / 0.3048 ft = 3.280839895013 ft):
@@ -331,6 +331,9 @@ Without K, evaluating 1 / c^3 at c = 1 Lp / Tp yields 1.0 Tp^3 / Lp^3 (dimension
 | **US Customary (ft, s)** | `9.835710564304 * 10^8 ft/s` | `115.861767458952 ft^4 / s^4` | `1.217651276968 * 10^-25 ft/s` | `1.050951753691 * 10^-27 s^3/ft^3` | `115.861767458952` (`(1 / 0.3048)^4`) |
 | **CGS (cm, s)** | `2.99792458 * 10^10 cm/s` | `1.0 * 10^8 cm^4 / s^4` | `3.711401092197 * 10^-24 cm/s` | `3.711401092197 * 10^-32 s^3/cm^3` | `1.0 * 10^8` (`100^4`) |
 | **Planck (Lp, Tp)** | `1 Lp / Tp` | `1.237990147236 * 10^-34 Lp^4 / Tp^4` | `1.237990147236 * 10^-34 Lp / Tp` | `1.0 Tp^3 / Lp^3` | `8.077608713062 * 10^33` (`c_si^4`) |
+
+---
+
 ## 3. Quantum Speed (Vq) and Virtual Speed of Light (Cv) Duality
 
 If a particle or object is accelerated to the **virtual speed of light (Cv)**, the relativistic Lorentz transformations of space and time (time dilation and length contraction) cause that object to appear from our laboratory reference frame to be moving at the **quantum speed (Vq)**.
@@ -641,10 +644,10 @@ v_apparent(Cv) = (Cv / gamma_max^2) / 2 (m/s):
 * **Strategic Overlay:** Autonomous Deep Space Navigational Shield and Collision Redirection
 * **Author:** John Adams Theibert Jr. (Drake Stratagem | TheDragonStratagem)
 * **Original Draft Date:** February 28, 2026
-* **Updated Mathematical Edition:** November 27, 2026 (v9.0 Standard -- Incorporates Dimensional Coupling Constant K = 1 m^4 / s^4 in SI Units)
-* **Parent Treatise:** Chrysalistry: The Codified Framework of Autopoietic Reality and the Eternal Afterlife Competition (Version 9.0)
-* **Repository:** https://github.com/dragonstratagem-blip/Chrysalistry
-* **License:** Creative Commons Attribution 4.0 International (CC BY 4.0) -- Common-law trademark rights reserved for Chrysalistry(TM), The Church of the Ewe Lamb(TM), Beginlessnessism(TM), The Superfractalon Field Hypothesis Cosmology(TM), and The Reality Settings Diagram(TM).
+* **Updated Mathematical Edition:** December 13, 2026 (v9.1 Standard -- Incorporates Dimensional Coupling Constant K = 1 m^4 / s^4 in SI Units)
+* **Parent Treatise:** Chrysalistry: The Codified Framework of Autopoietic Reality and the Eternal Afterlife Competition (Version 9.1)
+* **Repository:** [https://github.com/dragonstratagem-blip/Chrysalistry](https://github.com/dragonstratagem-blip/Chrysalistry)
+* **License:** Creative Commons Attribution 4.0 International (CC BY 4.0) -- Common-law trademark rights reserved for Chrysalistry(TM), The Church of the Ewe Lamb(TM), Solpanaleianism(TM), Beginlessnessism(TM), The Superfractalon Field Hypothesis Cosmology(TM), and The Reality Settings Diagram(TM).
 
 ---
 
@@ -930,10 +933,10 @@ rho_Lambda = rho_Lambda_mass * c^2
 
 ### 10.2 Unregulated Planck Zero-Point Energy Density (rho_ZPE_Planck)
 
-Summing quantum field theory zero-point vacuum fluctuations up to the Planck cutoff scale (Lp = 1.616255 * 10^-35 m, mp = 2.176434 * 10^-8 kg) yields the unregulated Planck vacuum energy density (rho_ZPE_Planck):
+Summing quantum field theory zero-point vacuum fluctuations up to the Planck cutoff scale (Lp = 1.616255 * 10^-35 m, m_planck = 2.176434 * 10^-8 kg) yields the unregulated Planck vacuum energy density (rho_ZPE_Planck):
 
 ```text
-rho_ZPE_Planck = (mp * c^2) / (Lp^3) = c^7 / (hbar * G^2)
+rho_ZPE_Planck = (m_planck * c^2) / (Lp^3) = c^7 / (hbar * G^2)
 ~> rho_ZPE_Planck = ((2.176434 * 10^-8 kg) * (299,792,458 m/s)^2) / (1.616255 * 10^-35 m)^3
 ~> rho_ZPE_Planck = (1.956082 * 10^9 J) / (4.222111 * 10^-105 m^3)
 ~> rho_ZPE_Planck = 4.632948 * 10^113 J / m^3
