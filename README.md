@@ -1,6 +1,3 @@
----
----
-
 ## README
 
 [HOME](./index.html)
@@ -13,8 +10,8 @@ Proof of prior art for the creation of the meta-religion Chrysalistry and its af
 ## Core Documents
 
 * **[Chrysalistry (Version 9.0)](./Chrysalistry.md)** -- Primary treatise: The Codified Framework of Autopoietic Reality and the Eternal Afterlife Competition.
-* **[The Church of the Ewe Lamb (Version 1.1)](./The-Church-of-the-Ewe-Lamb.md)** -- Closed solo-entry specification (Solpanaleianism) for the Competition to Design the Afterlife.
-* **[The Superfractalon Field Hypothesis Cosmology (Version 1.1)](./The-Superfractalon-Field-Hypothesis-Cosmology.md)** -- Mathematical specification for Quantum Speed (`Vq = K / c^3`), dimensional invariance, and experimental proposals.
+* **[The Church of the Ewe Lamb (Version 1.1)](./LambChurch.md)** -- Closed solo-entry specification (Solpanaleianism) for the Competition to Design the Afterlife.
+* **[The Superfractalon Field Hypothesis Cosmology (Version 1.1)](./Superfractalon.md)** -- Mathematical specification for Quantum Speed (`Vq = K / c^3`), dimensional invariance, and experimental proposals.
 
 ---
 
@@ -23,4 +20,4 @@ Proof of prior art for the creation of the meta-religion Chrysalistry and its af
 * **Author:** John Adams Theibert Jr. (Drake Stratagem | TheDragonStratagem)
 * **License:** Creative Commons Attribution 4.0 International (CC BY 4.0) -- Common-law trademark rights reserved for Chrysalistry(TM), The Church of the Ewe Lamb(TM), Solpanaleianism(TM), Beginlessnessism(TM), The Superfractalon Field Hypothesis Cosmology(TM), and The Reality Settings Diagram(TM).
 
-[HOME](./) 
+[HOME](./)
