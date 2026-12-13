@@ -11,8 +11,8 @@
 
 ### 1.1 Document Metadata
 
-* **Title:** Chrysalistry: The Codified Framework of Autopoietic Reality and the Eternal Afterlife Competition
-* **Subtitle:** A Formal Treatise on Universal Intelligence Scaling, Temporal Vector Fields, and the Perpetual Afterlife Descriptive Competition
+* **Purpose:** Chrysalistry: The Codified Framework of Autopoietic Reality and the Eternal Afterlife Competition
+* **Scope:** A Formal Treatise on Universal Intelligence Scaling, Temporal Vector Fields, and the Perpetual Afterlife Descriptive Competition
 * **Author Legal Name:** John Adams Theibert Jr.
 * **Pen Names / Handles:** Drake Stratagem | TheDragonStratagem
 * **Repository:** [https://github.com/dragonstratagem-blip/Chrysalistry](https://github.com/dragonstratagem-blip/Chrysalistry)
