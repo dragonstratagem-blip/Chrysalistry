@@ -14,6 +14,7 @@
 * **Subtitle:** A Formal Treatise on Universal Intelligence Scaling, Temporal Vector Fields, and the Perpetual Afterlife Descriptive Competition
 * **Author Legal Name:** John Adams Theibert Jr.
 * **Pen Names / Handles:** Drake Stratagem | TheDragonStratagem
+* **Repository:** [https://github.com/dragonstratagem-blip/Chrysalistry](https://github.com/dragonstratagem-blip/Chrysalistry)
 * **Primary Platform Handle:** @TheDragonStratagem (TikTok)
 * **Document Version:** 9.0 (Major ~3,000-word expansion incorporating Proper Divination [Kolob] vs. Improper Divination [Kokob] continuity mechanics, symmetrical Abysmal State distribution across gods/Reality Proper/people/The Arc/Satan, Machine Intellect nomenclature standardization, and comprehensive structural refinements across the treatise; following v8.8's FAQ Q20/A20, Section 5 Incapacity Exemption, Three-Node Evaluation Flowchart, Q21/A21, Genesis "image" Symphonym Cipher for Imaginary Infinity (-), standardized ASCII infinity hierarchy symbols (>O, oo, ~P, (-)), and Actinic Intellect substrate symmetry, v8.7's Quickening-and-Enkindling Symbiosis, v8.6's CC BY 4.0 open-source license and BibTeX citation record integration, and v8.5's SFHC dimensional coupling constant K = 1 m^4/s^4 in Vq = K / c^3)
 * **Date of Codification:** November 2026
