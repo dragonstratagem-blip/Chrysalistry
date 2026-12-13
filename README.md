@@ -15,3 +15,4 @@ Proof of prior art for the creation of the meta-religion Chrysalistry and its af
 
 * **Author:** John Adams Theibert Jr. (Drake Stratagem | TheDragonStratagem)
 * **License:** Creative Commons Attribution 4.0 International (CC BY 4.0) -- Common-law trademark rights reserved for Chrysalistry(TM), The Church of the Ewe Lamb(TM), Solpanaleianism(TM), Beginlessnessism(TM), The Superfractalon Field Hypothesis Cosmology(TM), and The Reality Settings Diagram(TM).
+ 
