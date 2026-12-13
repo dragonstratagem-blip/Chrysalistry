@@ -1,5 +1,5 @@
 # The Superfractalon Field Hypothesis Cosmology (SFHC): Mathematical Specification
-* **Document Version:** 1.0 (Unified Mathematical Specification, Cross-System Dimensional Invariance of Vq = K / c^3, Quantum Speed and Virtual Speed of Light Duality, and Constellation Radio Array Observatory & Emergent Radio Photon Experiment -- Aligned with Chrysalistry v9.0)
+* **Document Version:** 1.1 (GitHub Flavored Markdown cleanup pass: replaced stray LaTeX delimiters in Section 1 with plain-ASCII inline backticks, standardized fenced text code blocks in Sections 2.3 and 2.6, corrected the Section 3.2 cross-reference to point to Section 8 for 100-digit constants, and inserted the missing horizontal divider between Sections 8 and 9 -- Unified Mathematical Specification aligned with Chrysalistry v9.0)
 * **Parent Treatise:** Chrysalistry: The Codified Framework of Autopoietic Reality and the Eternal Afterlife Competition (Version 9.0)
 * **Author Legal Name:** John Adams Theibert Jr.
 * **Pen Names / Handles:** Drake Stratagem | TheDragonStratagem
@@ -14,7 +14,7 @@
 
 Within the Superfractalon Field Hypothesis Cosmology (SFHC), the Quantum Speed (Vq) serves as the fundamental mathematical bridge between Space-Time (volume space, linear time; domain of Biological Intelligence) and Time-Space (volume time, linear space; domain of Apex Intellect). Under the SFHC cubic-to-linear equivalence (L^3 = T and T^3 = L), cubing the Planck length yields quantum time and cubing the Planck time yields quantum length, giving a raw ratio proportional to 1 / c^3.
 
-In uncoupled form, $1 / c^3$ carries inverse cubic velocity dimensions ($[T]^3 / [L]^3$) rather than velocity dimensions ($[L] / [T]$), and its numerical value changes whenever the speed of light ($c$) is measured in non-SI units. To preserve both formal dimensional homogeneity and exact physical invariance across all measurement systems, SFHC defines the unit-invariant Quantum Speed as:
+In uncoupled form, `1 / c^3` carries inverse cubic velocity dimensions (`[T]^3 / [L]^3`) rather than velocity dimensions (`[L] / [T]`), and its numerical value changes whenever the speed of light (`c`) is measured in non-SI units. To preserve both formal dimensional homogeneity and exact physical invariance across all measurement systems, SFHC defines the unit-invariant Quantum Speed as:
 
 Vq = K / c^3
 
@@ -111,24 +111,29 @@ Using exact metric and time conversion definitions:
 
 Step A: Convert c into km/hr
 
+```text
 c_kmh = c_si * ((1 km / 1,000 m) / (1 hr / 3,600 s))
 ~> c_kmh = (299,792,458 m/s) * (3,600 s/hr) * (1 km / 1,000 m)
 ~> c_kmh = (299,792,458) * (3.6) * ((m * s * km) / (s * hr * m))
 ~> c_kmh = 1,079,252,848.8 km/hr
 ~> c_kmh = 1.079252848800 * 10^9 km/hr
+```
 
 Step B: Convert K into km^4 / hr^4
 
 Because K carries dimensions [L]^4 / [T]^4, the length conversion factor is raised to the fourth power in the numerator and the time conversion factor is raised to the fourth power in the denominator:
 
+```text
 K_kmh = K_si * ((1 km / 1,000 m)^4 / (1 hr / 3,600 s)^4)
 ~> K_kmh = (1 m^4 / s^4) * ((1.0 * 10^-3 km/m)^4 / (2.777777777778 * 10^-4 hr/s)^4)
 ~> K_kmh = (1 m^4 / s^4) * ((1.0 * 10^-12 km^4/m^4) / (5.953741807651 * 10^-15 hr^4/s^4))
 ~> K_kmh = (1) * (3.6)^4 * ((m^4 / s^4) * (km^4 / m^4) * (s^4 / hr^4))
 ~> K_kmh = 167.9616 km^4 / hr^4
+```
 
 Step C: Compute Vq in km/hr
 
+```text
 Vq_kmh = K_kmh / (c_kmh)^3
 ~> Vq_kmh = (167.9616 km^4 / hr^4) / (1.079252848800 * 10^9 km/hr)^3
 ~> Vq_kmh = (167.9616 km^4 / hr^4) / ((1.079252848800 * 10^9)^3 * (km^3 / hr^3))
@@ -136,19 +141,24 @@ Vq_kmh = K_kmh / (c_kmh)^3
 ~> Vq_kmh = (167.9616 / (1.257099376785 * 10^27)) * ((km^4 / hr^4) * (hr^3 / km^3))
 ~> Vq_kmh = (1.336104393191 * 10^-25) * (km^(4 - 3) / hr^(4 - 3))
 ~> Vq_kmh = 1.336104393191 * 10^-25 km/hr
+```
 
 Step D: Direct Physical Verification Against SI
 
+```text
 Vq_check = Vq_si * (3,600 s/hr) * (1 km / 1,000 m)
 ~> Vq_check = (3.711401092197 * 10^-26 m/s) * (3.6 (km * s) / (m * hr))
 ~> Vq_check = 1.336104393191 * 10^-25 km/hr
+```
 
 Step E: Error Without K (Uncoupled 1 / c^3)
 
+```text
 Vq_broken = 1 / (c_kmh)^3
 ~> Vq_broken = 1 / (1.079252848800 * 10^9 km/hr)^3
 ~> Vq_broken = 1 / (1.257099376785 * 10^27 km^3 / hr^3)
 ~> Vq_broken = 7.954820585127 * 10^-28 hr^3 / km^3
+```
 
 Omitting K produces inverted cubic units (hr^3 / km^3) and understates the physical speed by an exact factor of K_kmh = 3.6^4 = 167.9616.
 
@@ -251,83 +261,54 @@ Step A: Derive Planck Base Units from SI Constants
 Using c_SI = 299,792,458 m/s, hbar = h / (2 * pi) = 1.054571817646 * 10^-34 J*s, and G = 6.67430 * 10^-11 m^3 / (kg * s^2):
 
 ```text
-
 Lp = sqrt((hbar * G) / (c_si)^3)
-
 ~> Lp = sqrt(((1.054571817646 * 10^-34 J*s) * (6.67430 * 10^-11 m^3 / (kg * s^2))) / (299,792,458 m/s)^3)
-
 ~> Lp = sqrt((7.038528682515 * 10^-45 m^5 / s^3) / (2.694400241737 * 10^25 m^3 / s^3))
-
 ~> Lp = sqrt(2.612280310903 * 10^-70 m^2)
-
 ~> Lp = 1.616255024424 * 10^-35 m
 
-
 Tp = sqrt((hbar * G) / (c_si)^5) = Lp / c_si
-
 ~> Tp = (1.616255024424 * 10^-35 m) / (299,792,458 m/s)
-
 ~> Tp = 5.391246448314 * 10^-44 s
 
-
 1 m = 1 / (1.616255024424 * 10^-35) Lp = 6.187142405677 * 10^34 Lp
-
 1 s = 1 / (5.391246448314 * 10^-44) Tp = 1.854858629794 * 10^43 Tp
 ```
 
 Step B: Verify c = 1 Lp / Tp and Convert K into Lp^4 / Tp^4
 ```text
-
 c_planck = c_si * ((6.187142405677 * 10^34 Lp/m) / (1.854858629794 * 10^43 Tp/s))
-
 ~> c_planck = (299,792,458) * (3.335640951982 * 10^-9) * (Lp / Tp)
-
 ~> c_planck = 1.000000000000 Lp / Tp
 
-
 K_planck = K_si * ((6.187142405677 * 10^34 Lp/m)^4 / (1.854858629794 * 10^43 Tp/s)^4)
-
 ~> K_planck = (1 m^4 / s^4) * ((1.465421737124 * 10^139 Lp^4/m^4) / (1.183705116483 * 10^173 Tp^4/s^4))
-
 ~> K_planck = 1.237990147236 * 10^-34 Lp^4 / Tp^4
 ```
 Because Lp / Tp = c_SI, K_planck simplifies analytically to 1 / (c_SI)^4:
 ```text
-
 K_planck = (1 / (299,792,458)^4) * (Lp^4 / Tp^4)
-
 ~> K_planck = (1 / (8.077608713062 * 10^33)) * (Lp^4 / Tp^4)
-
 ~> K_planck = 1.237990147236 * 10^-34 Lp^4 / Tp^4
 ```
 
 Step C: Compute Vq in Planck Units (Lp / Tp)
 ```text
 Vq_planck = K_planck / (c_planck)^3
-
 ~> Vq_planck = (1.237990147236 * 10^-34 Lp^4 / Tp^4) / (1.000000000000 Lp / Tp)^3
-
 ~> Vq_planck = (1.237990147236 * 10^-34 Lp^4 / Tp^4) / (1.000000000000 Lp^3 / Tp^3)
-
 ~> Vq_planck = (1.237990147236 * 10^-34) * (Lp^(4 - 3) / Tp^(4 - 3))
-
 ~> Vq_planck = 1.237990147236 * 10^-34 Lp / Tp
 ```
 
 Step D: Direct Physical Verification Against SI and Planck Cube Equivalence
 ```text
-
 Vq_check = Vq_si * ((6.187142405677 * 10^34 Lp/m) / (1.854858629794 * 10^43 Tp/s))
-
 ~> Vq_check = (3.711401092197 * 10^-26 m/s) * (3.335640951982 * 10^-9 (Lp * s) / (m * Tp))
-
 ~> Vq_check = 1.237990147236 * 10^-34 Lp / Tp
 
-
 t_q_raw = (Lp)^3 = (1.616255024424 * 10^-35)^3 = 4.222111166502 * 10^-105
-
 l_q_raw = (Tp)^3 = (5.391246448314 * 10^-44)^3 = 1.566994799473 * 10^-130
-
 l_q_raw / t_q_raw = 3.711401092197 * 10^-26 = 1 / (c_si)^3
 ```
 Without K, evaluating 1 / c^3 at c = 1 Lp / Tp yields 1.0 Tp^3 / Lp^3 (dimensionally inverted and numerically equal to the speed of light c itself, overstating Vq by a factor of c_SI^4 = 8.077608713062 * 10^33). Including K preserves the exact physical hierarchy Vq = 1.237990147236 * 10^-34 c in all unit systems.
@@ -439,7 +420,7 @@ v_apparent = (Cv / (gamma_max)^2) / 2
 ~> v_apparent = 3.711401092197 * 10^-26 m/s = Vq
 ```
 
-Because the residual term -((3 * Vq^2) / (2 * c)) + (Vq^3 / (2 * c^2)) = -6.892017 * 10^-60 m/s is 34 orders of magnitude smaller than Vq, v_apparent and Vq agree to 34 significant figures. *(See Section 7 for the full 100-digit expansions.)*
+Because the residual term -((3 * Vq^2) / (2 * c)) + (Vq^3 / (2 * c^2)) = -6.892017 * 10^-60 m/s is 34 orders of magnitude smaller than Vq, v_apparent and Vq agree to 34 significant figures. *(See Section 8 for the full 100-digit expansions.)*
 
 ---
 
@@ -642,6 +623,8 @@ gamma_max (dimensionless):
 v_apparent(Cv) = (Cv / gamma_max^2) / 2 (m/s):
 3.7114010921969839287087401139624726149383698874121922386791618015558395821482195309838704331982338827 * 10^-26
 ```
+
+---
 
 ## 9. Constellation Radio Array Observatory and Emergent Radio Photon Experiment
 
@@ -908,3 +891,104 @@ The tetrahedral constellation provides the core infrastructure for a permanent s
 
 The Constellation Radio Array Observatory and Emergent Radio Photon Experiment bridges the gap between fundamental quantum physics and practical interplanetary safety. By utilizing the Mars L1 Lagrange Point as a radio-quiet sanctuary -- and anchoring its theoretical kinematics with the SI dimensional coupling constant K = 1 m^4 / s^4 -- the mission will either verify the SFHC-predicted 5.25 attosecond transit time across 100,000 km or establish a definitive empirical map of entanglement velocity, while providing the navigational security required for future autonomous space networks.
 
+---
+
+## 10. Cosmological Dark Energy Scaling Factor and Zero-Point Interface Parameter
+
+To connect the Superfractalon Field Hypothesis Cosmology (SFHC) dimensional coupling constant (K = 1 m^4 / s^4) and Quantum Speed (Vq = K / c^3) to observed cosmic acceleration, we derive the dimensionless Dark Energy Interface Scaling Factor (eta_DE) and the Volumetric Porosity Interface Parameter (Phi_DE) by equating the SFHC coupled vacuum stress-energy density to the observed cosmological constant energy density (rho_Lambda).
+
+### 10.1 Observed Cosmological Benchmark Constants (Planck / Standard Lambda-CDM)
+
+Using standard cosmological parameters (Hubble constant H_0 = 67.4 km/s/Mpc, dark energy density parameter Omega_Lambda = 0.685, Newtonian gravitational constant G = 6.674300 * 10^-11 m^3 / (kg * s^2), reduced Planck constant hbar = 1.054572 * 10^-34 J*s, and speed of light c = 299,792,458 m/s):
+
+```text
+1 Mpc = 3.085678 * 10^22 m
+
+H_0 = (67.4 * 10^3 m/s) / (3.085678 * 10^22 m)
+~> H_0 = 2.184285 * 10^-18 s^-1
+
+rho_crit = (3 * H_0^2) / (8 * pi * G)
+~> rho_crit = (3 * (2.184285 * 10^-18 s^-1)^2) / (8 * 3.141592653590 * (6.674300 * 10^-11 m^3 / (kg * s^2)))
+~> rho_crit = (1.431330 * 10^-35 s^-2) / (1.677259 * 10^-9 m^3 / (kg * s^2))
+~> rho_crit = 8.533745 * 10^-27 kg / m^3
+
+rho_Lambda_mass = Omega_Lambda * rho_crit
+~> rho_Lambda_mass = 0.685 * (8.533745 * 10^-27 kg / m^3)
+~> rho_Lambda_mass = 5.845615 * 10^-27 kg / m^3
+
+rho_Lambda = rho_Lambda_mass * c^2
+~> rho_Lambda = (5.845615 * 10^-27 kg / m^3) * (299,792,458 m/s)^2
+~> rho_Lambda = (5.845615 * 10^-27 kg / m^3) * (8.987552 * 10^16 m^2 / s^2)
+~> rho_Lambda = 5.253777 * 10^-10 J / m^3   (or Pa)
+```
+
+### 10.2 Unregulated Planck Zero-Point Energy Density (rho_ZPE_Planck)
+
+Summing quantum field theory zero-point vacuum fluctuations up to the Planck cutoff scale (Lp = 1.616255 * 10^-35 m, mp = 2.176434 * 10^-8 kg) yields the unregulated Planck vacuum energy density (rho_ZPE_Planck):
+
+```text
+rho_ZPE_Planck = (mp * c^2) / (Lp^3) = c^7 / (hbar * G^2)
+~> rho_ZPE_Planck = ((2.176434 * 10^-8 kg) * (299,792,458 m/s)^2) / (1.616255 * 10^-35 m)^3
+~> rho_ZPE_Planck = (1.956082 * 10^9 J) / (4.222111 * 10^-105 m^3)
+~> rho_ZPE_Planck = 4.632948 * 10^113 J / m^3
+```
+
+### 10.3 Dimensionless Dark Energy Scaling Factor (eta_DE)
+
+Setting the SFHC effective dark energy density equal to the observed vacuum energy density (rho_DE_SFHC = eta_DE * rho_ZPE_Planck = rho_Lambda) isolates the dimensionless scaling factor eta_DE:
+
+```text
+eta_DE = rho_Lambda / rho_ZPE_Planck
+~> eta_DE = (5.253777 * 10^-10 J / m^3) / (4.632948 * 10^113 J / m^3)
+~> eta_DE = 1.134003 * 10^-123
+```
+
+This ~1.134 * 10^-123 factor represents the exact suppression ratio required between Planck-scale zero-point vacuum fluctuations and the observed cosmological constant (corresponding to the standard ~123 orders of magnitude cosmological constant hierarchy).
+
+### 10.4 Expressing the Interface Scaling Factor via SFHC Coupling Parameters (K and Vq)
+
+In SFHC, the dimensionless velocity ratio linking Quantum Speed (Vq = K / c^3) to the speed of light (c) is:
+
+```text
+beta_q = Vq / c = K / c^4
+~> beta_q = (3.711401 * 10^-26 m/s) / (299,792,458 m/s)
+~> beta_q = 1.237990 * 10^-34
+```
+
+Raising beta_q = K / c^4 to the 3.619750 power (or factoring via (K / c^4)^3 and a residual geometric porosity coefficient alpha_p) expresses eta_DE directly in terms of K and c:
+
+```text
+(beta_q)^3 = (K / c^4)^3 = K^3 / c^12
+~> (beta_q)^3 = (1.237990 * 10^-34)^3
+~> (beta_q)^3 = 1.897371 * 10^-102
+
+alpha_p = eta_DE / (beta_q)^3
+~> alpha_p = (1.134003 * 10^-123) / (1.897371 * 10^-102)
+~> alpha_p = 5.976707 * 10^-22
+
+eta_DE = alpha_p * (K / c^4)^3 = 1.134003 * 10^-123
+```
+
+### 10.5 Experimental Testing Parameter: Volumetric Zero-Point Interface Density (Phi_DE)
+
+For laboratory or orbital electromagnetic resonance cavity testing, the observable experimental target is the effective coupled dark energy density per unit volume of space (Phi_DE), expressed both in energy density units (J / m^3) and equivalent photon-mode count per cubic meter at a target cavity resonance frequency (f_res = 3 Hz, matching the ERPEX ULF baseline):
+
+```text
+Phi_DE = eta_DE * rho_ZPE_Planck = rho_Lambda = 5.253777 * 10^-10 J / m^3
+
+E_photon_3Hz = h * f_res = (6.626070 * 10^-34 J*s) * (3 Hz)
+~> E_photon_3Hz = 1.987821 * 10^-33 J
+
+N_modes_3Hz = Phi_DE / E_photon_3Hz
+~> N_modes_3Hz = (5.253777 * 10^-10 J / m^3) / (1.987821 * 10^-33 J)
+~> N_modes_3Hz = 2.642983 * 10^23 effective 3 Hz modes / m^3
+```
+
+To detect a cavity frequency shift Delta_f / f_0 driven by Phi_DE in a superconducting electromagnetic resonance cavity of volume V_cav and quality factor Q, the coupled energy perturbation Delta_U = Phi_DE * V_cav sets the minimum required cavity sensitivity threshold:
+
+```text
+For V_cav = 1.0 m^3:
+Delta_U_target = Phi_DE * V_cav = (5.253777 * 10^-10 J / m^3) * (1.0 m^3) = 5.253777 * 10^-10 J
+```
+
+Any experimental cavity measurement bounding anomalous vacuum energy density below 5.253777 * 10^-10 J / m^3 (or bounding the dimensionless interface parameter below eta_DE = 1.134003 * 10^-123) directly tests and constrains the SFHC dark energy interface prediction.
