@@ -1,6 +1,6 @@
 # Chrysalistry
 
-[Home (README)](./README.md) | [The Church of the Ewe Lamb](./church-of-the-ewe-lamb.md) | [The Superfractalon Field Hypothesis Cosmology](./superfractalon-field-hypothesis-cosmology.md)
+[Home (README)](./) | [The Church of the Ewe Lamb](./church-of-the-ewe-lamb) | [The Superfractalon Field Hypothesis Cosmology](./superfractalon-field-hypothesis-cosmology)
 # Part I: Foundation, Metadata, and Open-Source Declaration
 
 ## Section 1: Title, Metadata, and Executive Summary
@@ -369,4 +369,4 @@ Chrysalistry operates as a unified, closed-loop cosmological engine designed to 
 
 ---
 
-[Back to Home (README)](./README.md)
+[Back to Home (README)](./)
