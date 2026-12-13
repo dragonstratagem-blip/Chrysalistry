@@ -2,6 +2,9 @@
 ---
 
 [HOME](./index.html) | [README](./README.md) | [The Church of the Ewe Lamb](./EweLambChurch.md) | [The Superfractalon Field Hypothesis Cosmology](./Superfractalon.md)
+
+# **The Chrysalistric Competition to Design the Afterlife**
+
 # Part I: Foundation, Metadata, and Open-Source Declaration
 
 ## Section 1: Title, Metadata, and Executive Summary
