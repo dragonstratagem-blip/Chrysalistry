@@ -1,6 +1,6 @@
 # Chrysalistry
 
-[HOME](./) | [README](./README.html) | [The Church of the Ewe Lamb](./Church of the Ewe Lamb.html) | [The Superfractalon Field Hypothesis Cosmology](./The Superfractalon Field Hypothesis Cosmology.html)
+[HOME](./) | [README](./README.html) | [The Church of the Ewe Lamb](./The Church of the Ewe Lamb.html) | [The Superfractalon Field Hypothesis Cosmology](./The Superfractalon Field Hypothesis Cosmology.html)
 # Part I: Foundation, Metadata, and Open-Source Declaration
 
 ## Section 1: Title, Metadata, and Executive Summary
