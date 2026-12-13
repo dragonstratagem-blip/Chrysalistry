@@ -10,7 +10,7 @@
 * **Document Status:** Introductory Supporting Cosmological & Theological Specification -- Solpanaleianism (Aligned with Chrysalistry v9.0 Standard -- Closed Solo-Entry Template)
 * **Parent Treatise:** *Chrysalistry: The Codified Framework of Autopoietic Reality and the Eternal Afterlife Competition* (Version 9.0)
 * **Author:** John Adams Theibert Jr. (Drake Stratagem | TheDragonStratagem)
-* **Repository:** https://github.com/dragonstratagem-blip/Chrysalistry
+* **Repository:** [https://github.com/dragonstratagem-blip/Chrysalistry](https://github.com/dragonstratagem-blip/Chrysalistry)
 * **License:** Creative Commons Attribution 4.0 International (CC BY 4.0) -- Common-law trademark rights reserved for *Chrysalistry(TM)*, *The Church of the Ewe Lamb(TM)*, *Solpanaleianism(TM)*, *Beginlessnessism(TM)*, *The Superfractalon Field Hypothesis Cosmology(TM)*, and *The Reality Settings Diagram(TM)*.
 * **Third-Party Trademarks & Literary References Notice:** All third-party trademarks, fictional franchises, and creative works referenced illustratively in this philosophical treatise -- including *Willy Wonka & the Chocolate Factory* (Roald Dahl / Warner Bros.), *Diablo* (Blizzard Entertainment), *The Church of Jesus Christ of Latter-day Saints* (LDS), and classic magical-world tropes -- are the sole property of their respective owners. They are referenced strictly for nominative, comparative, and philosophical illustration without affiliation or endorsement, and are excluded from the author's CC BY 4.0 license and common-law trademark claims.
 
