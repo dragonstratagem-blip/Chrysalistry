@@ -1,3 +1,6 @@
+---
+---
+
 # The Superfractalon Field Hypothesis Cosmology (SFHC): Mathematical Specification
 
 [HOME](./index.html) | [README](./README.md) | [Chrysalistry](./Chrysalistry.md) | [The Church of the Ewe Lamb](./EweLambChurch.md)
