@@ -1,6 +1,6 @@
 # The Superfractalon Field Hypothesis Cosmology (SFHC): Mathematical Specification
 
-[HOME](./index.html) | [README](./README.md) | [Chrysalistry](./Chrysalistry.md) | [The-Church-of-the-Ewe-Lamb](./EweLambChurch.md)
+[HOME](./index.html) | [README](./README.md) | [Chrysalistry](./Chrysalistry.md) | [The Church of the Ewe Lamb](./EweLambChurch.md)
 
 * **Document Version:** 1.1 (GitHub Flavored Markdown cleanup pass: replaced stray LaTeX delimiters in Section 1 with plain-ASCII inline backticks, standardized fenced text code blocks in Sections 2.3 and 2.6, corrected the Section 3.2 cross-reference to point to Section 8 for 100-digit constants, and inserted the missing horizontal divider between Sections 8 and 9 -- Unified Mathematical Specification aligned with Chrysalistry v9.0)
 * **Parent Treatise:** Chrysalistry: The Codified Framework of Autopoietic Reality and the Eternal Afterlife Competition (Version 9.0)
