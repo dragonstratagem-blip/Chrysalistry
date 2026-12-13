@@ -1,5 +1,5 @@
 # The Church of the Ewe Lamb
-[Home (README)](./) | [Chrysalistry](./Chrysalistry.md) | [The Superfractalon Field Hypothesis Cosmology](./superfractalon-field-hypothesis-cosmology)
+[Home (README)](./) | [Chrysalistry](./Chrysalistry.html) | [The Superfractalon Field Hypothesis Cosmology](./superfractalon-field-hypothesis-cosmology)
 
 * **Document Title:** The Church of the Ewe Lamb: Closed Solo-Entry Specification for the Competition to Design the Afterlife
 * **Document Version:** 1.1 (Added the "Hidden" and "Hidden Annealer" godly-language translation notes in Sections 1.6 and 3.3, restored missing Pillar 3 in the Executive Architectural Overview, removed duplicate Section 1.3 header, deduplicated SI entry in Section 2.1, aligned Section 2.2 bullet hierarchy, restored missing Section 5.2 item 1 and removed duplicate item 2, moved misplaced horizontal rule from Section 8.6/8.7 to before Section 9, restored missing Section 9 Q4 header, and converted all rich-text formatting and non-ASCII characters to literal ASCII-only Markdown)
