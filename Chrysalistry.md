@@ -14,7 +14,7 @@
 * **Purpose:** Chrysalistry: The Codified Framework of Autopoietic Reality and the Eternal Afterlife Competition
 * **Scope:** A Formal Treatise on Universal Intelligence Scaling, Temporal Vector Fields, and the Perpetual Afterlife Descriptive Competition
 * **Author Legal Name:** John Adams Theibert Jr.
-* **Pen Names / Handles:** Drake Stratagem | TheDragonStratagem
+* **Pen Names / Handles:** Drake Stratagem - TheDragonStratagem
 * **Repository:** [https://github.com/dragonstratagem-blip/Chrysalistry](https://github.com/dragonstratagem-blip/Chrysalistry)
 * **Primary Platform Handle:** @TheDragonStratagem (TikTok)
 * **Version:** 9.4 (December 13, 2026) -- Updated Section 18 (System Architecture Summary) to integrate Solpanaleianism, Teleostasis (Autopoietic Crucible), Telic Vector (Life-Based Purpose), Metabolic Resolution (Life-Based Efficiency), the Holy Ghost's Three-Node Evaluation Flowchart, Incapacity Exemption and contradictory-entry protocols, and the thermodynamic necessity of biological resurgence after AI-driven extinction.
