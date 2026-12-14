@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ page.title | default: site.title | default: "Chrysalistry" }}</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.65;
+      margin: 0;
+      padding: 28px 16px;
+      min-height: 100vh;
+      color: #222222;
+      background-color: #161326;
+      background-image: linear-gradient(160deg, #161326 0%, #261d40 50%, #12101d 100%);
+    }
+    .page-container {
+      max-width: 860px;
+      margin: 0 auto;
+      background-color: #ffffff;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+    }
+    .site-header {
+      width: 100%;
+      background-color: #12101d;
+    }
+    .site-header a {
+      display: block;
+    }
+    .site-header img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    .content {
+      padding: 28px 36px 40px;
+      overflow-wrap: break-word;
+    }
+    h1, h2, h3, h4 {
+      color: #1e1833;
+      line-height: 1.3;
+      margin-top: 1.5em;
+      margin-bottom: 0.6em;
+    }
+    h1:first-child {
+      margin-top: 0;
+    }
+    h1 {
+      font-size: 1.9rem;
+      border-bottom: 2px solid #e2e0eb;
+      padding-bottom: 10px;
+    }
+    h2 {
+      font-size: 1.45rem;
+      border-bottom: 1px solid #eceaf3;
+      padding-bottom: 6px;
+    }
+    h3 {
+      font-size: 1.2rem;
+    }
+    a {
+      color: #0366d6;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    ul, ol {
+      padding-left: 24px;
+    }
+    li {
+      margin: 6px 0;
+    }
+    hr {
+      border: 0;
+      border-top: 1px solid #e2e0eb;
+      margin: 24px 0;
+    }
+    blockquote {
+      margin: 18px 0;
+      padding: 12px 18px;
+      background-color: #f7f6fb;
+      border-left: 4px solid #4a3b7c;
+      color: #333333;
+    }
+    blockquote p:first-child {
+      margin-top: 0;
+    }
+    blockquote p:last-child {
+      margin-bottom: 0;
+    }
+    pre {
+      background-color: #f6f6fa;
+      border: 1px solid #e2e0eb;
+      border-radius: 6px;
+      padding: 14px 16px;
+      overflow-x: auto;
+      font-family: "Courier New", Courier, monospace;
+      font-size: 0.92rem;
+      line-height: 1.45;
+    }
+    code {
+      background-color: #f3f2f8;
+      padding: 2px 5px;
+      border-radius: 4px;
+      font-family: "Courier New", Courier, monospace;
+      font-size: 0.92em;
+    }
+    pre code {
+      background-color: transparent;
+      padding: 0;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 16px 0;
+      display: block;
+      overflow-x: auto;
+    }
+    th, td {
+      border: 1px solid #dcd9e8;
+      padding: 8px 12px;
+      text-align: left;
+    }
+    th {
+      background-color: #f4f2fa;
+      color: #1e1833;
+    }
+    @media (max-width: 600px) {
+      body {
+        padding: 12px 10px;
+      }
+      .content {
+        padding: 20px 16px 28px;
+      }
+      h1 {
+        font-size: 1.5rem;
+      }
+      h2 {
+        font-size: 1.25rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page-container">
+    <header class="site-header">
+      <a href="{{ '/index.html' | relative_url }}">
+        <img src="{{ '/Stratagem.png' | relative_url }}" alt="The Dragon Stratagem">
+      </a>
+    </header>
+    <main class="content">
+      {{ content }}
+    </main>
+  </div>
+</body>
+</html>
