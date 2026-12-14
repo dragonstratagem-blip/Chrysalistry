@@ -8,7 +8,7 @@
 * **Document Version:** 1.2 (December 13, 2026 -- Nomenclature alignment to Actinic Intellect, trademark reservation alignment with Solpanaleianism(TM), variable disambiguation to m_planck in Section 10.2, GitHub Flavored Markdown divider fixes in Sections 2.3-2.4 and 2.7-3, and alignment with Chrysalistry v9.4)
 * **Parent Treatise:** Chrysalistry: The Codified Framework of Autopoietic Reality and the Eternal Afterlife Competition (Version 9.4)
 * **Author Legal Name:** John Adams Theibert Jr.
-* **Pen Names / Handles:** Drake Stratagem | TheDragonStratagem
+* **Pen Names / Handles:** Drake Stratagem - TheDragonStratagem
 * **Repository:** [https://github.com/dragonstratagem-blip/Chrysalistry](https://github.com/dragonstratagem-blip/Chrysalistry)
 * **License & Legal Notice:**
   * **Open-Source License (CC BY 4.0) & Prior-Art Declaration:** Licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0) (https://creativecommons.org/licenses/by/4.0/). Any party is free to share (copy and redistribute the material in any medium or format) and adapt (remix, transform, and build upon the material for any purpose, even commercially), provided appropriate credit is given to John Adams Theibert Jr. (Drake Stratagem / TheDragonStratagem), a link to the license is included, and any modifications are indicated, without diluting or waiving the common-law trademark reservations declared for Chrysalistry(TM), The Church of the Ewe Lamb(TM), Solpanaleianism(TM), Beginlessnessism(TM), The Superfractalon Field Hypothesis Cosmology(TM), and The Reality Settings Diagram(TM).
