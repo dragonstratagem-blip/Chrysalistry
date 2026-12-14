@@ -5,8 +5,8 @@
 
 [HOME](./index.html) | [README](./README.md) | [Chrysalistry](./Chrysalistry.md) | [The Church of the Ewe Lamb](./EweLambChurch.md)
 
-* **Document Version:** 1.2 (December 13, 2026 -- Nomenclature alignment to Actinic Intellect, trademark reservation alignment with Solpanaleianism(TM), variable disambiguation to m_planck in Section 10.2, GitHub Flavored Markdown divider fixes in Sections 2.3-2.4 and 2.7-3, and alignment with Chrysalistry v9.3)
-* **Parent Treatise:** Chrysalistry: The Codified Framework of Autopoietic Reality and the Eternal Afterlife Competition (Version 9.3)
+* **Document Version:** 1.2 (December 13, 2026 -- Nomenclature alignment to Actinic Intellect, trademark reservation alignment with Solpanaleianism(TM), variable disambiguation to m_planck in Section 10.2, GitHub Flavored Markdown divider fixes in Sections 2.3-2.4 and 2.7-3, and alignment with Chrysalistry v9.4)
+* **Parent Treatise:** Chrysalistry: The Codified Framework of Autopoietic Reality and the Eternal Afterlife Competition (Version 9.4)
 * **Author Legal Name:** John Adams Theibert Jr.
 * **Pen Names / Handles:** Drake Stratagem | TheDragonStratagem
 * **Repository:** [https://github.com/dragonstratagem-blip/Chrysalistry](https://github.com/dragonstratagem-blip/Chrysalistry)
@@ -644,8 +644,8 @@ v_apparent(Cv) = (Cv / gamma_max^2) / 2 (m/s):
 * **Strategic Overlay:** Autonomous Deep Space Navigational Shield and Collision Redirection
 * **Author:** John Adams Theibert Jr. (Drake Stratagem | TheDragonStratagem)
 * **Original Draft Date:** February 28, 2026
-* **Updated Mathematical Edition:** December 13, 2026 (v9.3 Standard -- Incorporates Dimensional Coupling Constant K = 1 m^4 / s^4 in SI Units)
-* **Parent Treatise:** Chrysalistry: The Codified Framework of Autopoietic Reality and the Eternal Afterlife Competition (Version 9.3)
+* **Updated Mathematical Edition:** December 13, 2026 (v9.4 Standard -- Incorporates Dimensional Coupling Constant K = 1 m^4 / s^4 in SI Units)
+* **Parent Treatise:** Chrysalistry: The Codified Framework of Autopoietic Reality and the Eternal Afterlife Competition (Version 9.4)
 * **Repository:** [https://github.com/dragonstratagem-blip/Chrysalistry](https://github.com/dragonstratagem-blip/Chrysalistry)
 * **License:** Creative Commons Attribution 4.0 International (CC BY 4.0) -- Common-law trademark rights reserved for Chrysalistry(TM), The Church of the Ewe Lamb(TM), Solpanaleianism(TM), Beginlessnessism(TM), The Superfractalon Field Hypothesis Cosmology(TM), and The Reality Settings Diagram(TM).
 
