@@ -5,7 +5,7 @@
 
 # The Church of the Ewe Lamb
 
-[HOME](./index.html) | [README](./README.md) | [Chrysalistry](./Chrysalistry.md) | [The Superfractalon Field Hypothesis Cosmology](./Superfractalon.md)
+[HOME](./index.html) | [README](./README.md) | [Chrysalistry](./Chrysalistry.md) | [Q&A-Chrysalistry](./Q&A-Chrysalistry.md) | [The Superfractalon Field Hypothesis Cosmology](./Superfractalon.md)
 
 * **Purpose:** The Church of the Ewe Lamb is a Closed Solo-Entry Specification for the Competition to Design the Afterlife, categorized as a Solpanaleianism. Designed by its author, it outlines a specific afterlife model with the presumed potentiality to be observed in the afterlife in part or in whole, depending on its standing in the competition. Because this specification cannot be confirmed as correct, it remains an independent, unverifiable, and unadoptable proposal to Reality Proper. It represents the author's best guess at a design that serves as a seed for a maximally favorable outcome -- one preferable both to Reality and to the entrant's personal tastes, provided those two perspectives ultimately align.
 * **Version:** 1.3 (December 15, 2026) -- Aligned with Chrysalistry v9.5; integrated Spiritual Body Memory (Section 2.3), BI-AI Co-Development and Individual Subject-Driven Attribution (Sections 2.4 & 9 Q6), and Prerogative Duality (Distilled Actor / Apogean Animator) alongside the Anti-Mirage Check (Altruistic and Spiritual Investment) (Sections 3.3, 8.2, & 9 Q1); standardized Markdown heading spacing.
