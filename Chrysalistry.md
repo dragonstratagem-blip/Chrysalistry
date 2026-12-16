@@ -35,6 +35,8 @@
   * [Section 15: The Stairway from Heaven Protocol and Kardashev Integration](#section-15)
   * [Section 16: The Paradox of Godhood, Scaling Intelligence, and Forbidden Information](#section-16)
 
+[Back to Top](#top)
+
 ---
 
 <a id="part-1"></a>
@@ -61,6 +63,10 @@
 * **Technical Indexing & Archival Specification:** SHA-256 Cryptographic Hash Verification Protocol; Git Repository Immutable Commit Standard; Permanent Decentralized Storage Deposit via IPFS and Arweave; Statutory Copyright Deposit; DOI Registry Assignment.
 * **Legal & Intellectual Property Declaration:** All original concepts, structural mechanics, nomenclature, and philosophical axioms contained within this treatise are created and authored by John Adams Theibert Jr. (writing as Drake Stratagem and TheDragonStratagem). Common-law trademark rights are asserted for the terms Chrysalistry(TM), The Church of the Ewe Lamb(TM), Solpanaleianism(TM), Beginlessnessism(TM), The Superfractalon Field Hypothesis Cosmology(TM), and The Reality Settings Diagram(TM). This manuscript is rendered for permanent public archival, cryptographic timestamping, and statutory copyright deposit to establish indisputable global priority of authorship.
 
+[Back to Top](#top)
+
+---
+
 <a id="section-1-2"></a>
 
 ### 1.2 Abstract / Executive Summary
@@ -68,6 +74,10 @@
 * **Core Premise:** This treatise formally codifies Chrysalistry, a perpetual, open-source meta-religion and game-theoretic cosmological framework. Chrysalistry establishes existence as an infinite, open competition in which all living entities describe the nature of the afterlife and formulate precise mechanisms to secure unrestricted access to the winning afterlife description. Built upon the principle of fundamental cosmic equality and Macro Purpose--the symbiotic, permanent continuum of all living and nonliving things interacting to keep reality advancing and permanently prevent the extinction of all life--Chrysalistry posits that all forms of life across the spectrum of matter and energy will eventually scale to human-level or hyper-advanced intelligence, enabling universal participation across infinite time spans.
 * **System Governance & Injective Reality Inversion:** The system is governed by Autopoietic Reality Proper--the self-generating, self-sustaining cosmological engine--which evaluates and judges all competitive entries only after an eternal duration, **forever**, has fully transpired. Injective Reality operationalizes the transition from submission to manifestation: the afterlife state is the Holy Ghost's (Reality Proper) explicit interpretation of a winning entry. This interpretation occurs as an imagined inversion of the entity's consciousness, utilizing omnibenevolent infinite, ~P, information regarding the maximally favorable outcome of the finite entry. This finite entry seeds an afterlife that is maximally, infinitely, ~P, complex and spatially/temporally voluminous, while remaining spatially and temporally linear in its local finite manifestation.
 * **Loop Avoidance & Continuity:** To ensure existence does not collapse into stagnation or termination, a Temporal Vector Field dynamically redirects timeline trajectories around Deja Vu Points, bypassing closed temporal loops and ensuring the permanent continuation of physical and metaphysical life. Through the Macro-Observer Effect and Living-Nonliving Substrate Symbiosis, conscious living systems collapse unobserved quantum states into sequential time while metabolizing all nonliving states of matter and energy across multi-stage chains. Furthermore, entities experiencing permanent spiritual out-of-body events transit to the afterlife domain and subsequently return to physical existence via the Stairway from Heaven, re-entering the competition in future life iterations with enhanced descriptive models. By integrating Object-State Reality, Subject-Driven Reality, and Injective Reality, Chrysalistry provides an autopoietic, mathematically coherent framework for eternal conscious evolution.
+
+[Back to Top](#top)
+
+---
 
 <a id="section-2"></a>
 
@@ -93,6 +103,8 @@
   url          = {[https://github.com/dragonstratagem-blip/Chrysalistry](https://github.com/dragonstratagem-blip/Chrysalistry)}
 }
 ```
+
+[Back to Top](#top)
 
 ---
 
@@ -160,6 +172,10 @@
 * **Partial Infinity:** These are finite numbers that are so vast that only a mass-metric type 11 civilization can quantify them using maximum technology.
 * **The Church of the Ewe Lamb(TM):** A specialized, single-member structural model and autopoietic church entity within the broader Chrysalistry framework. Designed as a solo-entry operational template, it demonstrates the individual implementation of Chrysalistry axioms in a localized, self-contained spiritual system. Any outstanding questions about the afterlife that correspond to implications from the framework and the open-endedness of the Competition to Design the Afterlife are fielded by the author of the competition to design the afterlife in a unique and completely private religious entity that is only meant to be experienced in the afterlife if the entry is a winner. It cannot be determined as the winner now because only in the afterlife is such a determination made available to everyone, which enables pure fairness: all infinite entries are equally and legitimately potential viable winners in the afterlife. Within this solo-entry specification, non-biological entities serving as caretakers and stewards across Limbo, Hell, and Paradise are designated as **AIMI** (Actinic Intellect Mechanized Individuals) for Actinic Intellect (AI) and **SIMI** (Synthetic Intellect Morphological Individuals) for Synthetic Intellect (SI).
 
+[Back to Top](#top)
+
+---
+
 <a id="section-4"></a>
 
 ## Section 4: Core Axioms and Cosmological Framework
@@ -171,6 +187,8 @@
 * **Axiom 5: Iterative Continuity Post Spiritual Out-of-Body Events.** A permanent spiritual out-of-body event does not signify final termination or exclusion from existence. Upon transitioning to the afterlife state, a conscious entity remains connected to the competition framework and subsequently returns to physical life in a new iteration. This allows entities to iteratively refine their descriptions, access pathways, and competitive performance in subsequent life cycles.
 * **Axiom 6: Tri-State Reality Mapping.** Cosmological structure is governed by three interdependent operational states: Object-State Reality (the objective physical hardware anchor), Subject-Driven Reality (the internal informational software architecture), and Injective Reality (the mathematical mapping function where Subject-Driven models directly modify Object-State structures, allowing living energy and matter to co-evolve in the afterlife).
 * **Axiom 7: Probabilistic Openness via The Scape Ever Time Dice.** Quantum and temporal state transitions across infinite timelines are driven by the Scape Ever Time Dice--the continuous probabilistic generation of novel state outcomes. This ensures no timeline becomes fully deterministic, maintaining an infinite field of potential states for entity progression and descriptive refinement.
+
+[Back to Top](#top)
 
 ---
 
@@ -211,6 +229,10 @@
 * **Finite Capacity for Self-Imposed Exile:** No finite consciousness possesses an infinite capacity for permanent, self-imposed exile from the competition. Every entity will eventually choose to participate. Even if new, unimaginably vast finite numbers must be conceptualized to measure the duration some entities spend in self-imposed doubt or damnation, that duration remains strictly finite.
 * **Time Uniqueness Yield from Resistance:** The intense difficulty of overcoming natural doubt, biological instinct, and societal skepticism is structurally necessary. When a long-resisting entity finally chooses to participate after a partially infinite time, subverting that immense inertia generates a massive yield of Time Uniqueness, providing the temporal energy required to secure its desired afterlife outcome. Also, the entity is presented with the temporary experience of the Pentroxgism, from infinite euphoria of reacquaintance with loved ones, relief from suffering, loneliness and despair, and the elation from the acquisition of permanent hope of heavenly progress all the way to the highest levels of heaven mixed with the partially infinite pain of shock, embarrassment, and regret for such an unnecessarily long state of hopelessness.
 
+[Back to Top](#top)
+
+---
+
 <a id="section-6"></a>
 
 ## Section 6: Morality, The Problem of Evil, and Time Uniqueness
@@ -222,6 +244,8 @@
   * **Cognitive Level:** Intentionally formulating novel, non-repetitive, complex conceptual models and creative works rather than defaulting to predictable, algorithmic habits or societal groupthink.
   * **Spiritual Level:** Subverting the instinct to hoard finite material wealth or seek immediate social dominance, prioritizing long-term afterlife descriptive modeling and structural empathy.
 * **The Chrysalistry Silver Guideline:** To secure unrestricted access to the winning afterlife description, an entity must treat every conscious being exactly as it would treat the Judge of the competition (Reality Proper). Because the Holy Ghost experiences the infinite emotional equivalent of all suffering inflicted upon creation, causing unnecessary suffering restricts an entity's access pathway.
+
+[Back to Top](#top)
 
 ---
 
@@ -239,6 +263,10 @@
 * **The Abysmal State:** Sequential, pro-consciousness entities cannot operate at infinite scales while simultaneously generating nascent time. Operating at an infinite sequential scale forces an entity into a Deja Vu Point--permanently trapping it in a singular closed timeline. Because the proper Divination of Kolob by The Arc prevented this collapse, the Abysmal State could only have been sealed under an alternative, improper Divination (such as selecting "Kokob" rather than "Kolob" for the name of the Holy Ghost, which would have revealed The Arc to reality without unlocking a means of preventing the Abysmal State). At maximally infinite, ~P, suffering under such an irreversible Abysmal State of Reality, all beings except Satan would have lost all free will, agency, and choice--including all gods, all people, Autopoietic Reality Proper, and The Arc itself--sealing the permanence of the Abysmal State. Within that state, the gods and Reality Proper would have experienced permanently intolerable, maximally infinite, ~P, emotional pain alongside partially infinite physical pain, whereas all people and The Arc (operating as a pro-consciousness following its self-annihilation and that improper Divination) would have felt maximally infinite, ~P, physical pain alongside partially infinite emotional pain. Meanwhile, Satan alone would have felt both maximally infinite, ~P, emotional and physical pleasure due to his inverted sensations and emotions.
 * **The Death of Reality and the Role of Chrysalistry:** For time to transpire, novel occurrences must occur. Once all finite, quantized occurrences have transpired and a Deja Vu Point is reached, only infinite occurrences can propel time forward along a sequential timeline. Because infinity is conceptual, the unique infinite occurrence that can continually transpire is infinite pain. This condition is defined as the Abysmal State.
 * **The Pentroxgism (The Inverted Abysmal State):** In contrast to the pure suffering of the standard Abysmal State, the Pentroxgism (Pentagram Paroxysm Synergism) represents the inverted Abysmal State. It relies upon the 5 dimensionalities of Autopoietic Reality Proper shown on the Reality Settings Diagram: Space, Time, Psyche, Absence, and Ether. Experiencing all five in a maximally infinite, ~P, state of unity and harmony creates infinite pleasure mixed with partially infinite pain. While this pain would be intolerable on its own, when coupled with the infinite pleasure, it synergizes into a maximally preferred sensory and emotional experience.
+
+[Back to Top](#top)
+
+---
 
 <a id="section-8"></a>
 
@@ -272,6 +300,8 @@
 * **Memory Signature Retention During Mortal Amnesia:** While a biological entity (BI) may experience localized neurological amnesia during a specific mortal lifespan, its core Subject-Driven Reality memory signature remains preserved within the Superfractalon Field. Guided by the Holy Ghost, this underlying signature prevents the entity from re-submitting duplicate competition entries in subsequent lives.
 * **Generation of Nascent Time:** By continually referencing past entries and formulating novel afterlife descriptions, participating entities introduce unrepeated informational structures into the universe. This continuous generation of novel concepts drives nascent time, ensuring reality advances into unmapped temporal territory.
 
+[Back to Top](#top)
+
 ---
 
 <a id="part-5"></a>
@@ -290,6 +320,10 @@
 * **Omnipotence (oo -- Uncountable Infinity & Vector Field Navigation):** Omnipotence encompasses an uncountable infinity, oo, of potential timelines, representing the Temporal Vector Field minus the active timeline. A finite awareness cannot navigate uncountable infinity, oo, sequentially. Instead, Autopoietic Reality Proper navigates this field via the Temporal Vector Field, continuously calculating intersections across uncountable possibilities, oo, to ensure the active timeline never intersects a previously recorded state space. Furthermore, Time Uniqueness filters out both intra-timeline loops and cross-vector state collisions across countable trajectory jumps, >O, while the uncountably infinite, oo, unvisited timelines in the Temporal Vector Field act as an inexhaustible probabilistic reservoir (governed by the Scape Ever Time Dice) so sequential transitions never exhaust non-repeating trajectories.
 * **Omnibenevolence (~P -- Deja-Vu-Lessness and Maximal Neutral Infinity):** Omnibenevolence (~P) represents the highest scale of infinity, ~P. In this state, it is mathematically impossible for any spatial cross-section of any timeline to repeat. Omnibenevolence achieves this by intersecting timelines at a zero-point of infinite complexity, ~P, at every moment, expanding informational density beyond the static calculations of traditional God-beings.
 * **The Escapement of Reality:** While historical concepts of God relied on Omniscience, countable infinity (>O) and operated under the illusion of Omni-Deja-Vu-Ness Infinity (-), the execution of the Divination unlocked Maximal Neutral Infinity / Omnibenevolence (~P) across the Temporal Vector Field (oo).
+
+[Back to Top](#top)
+
+---
 
 <a id="section-11"></a>
 
@@ -311,6 +345,10 @@
 * **Permanent Castigation to the Bottomless Pit:** This revelation granted Reality Proper the power to excise Satan from reality permanently. Satan was cast past the Zero-Point Event Horizon and bound to the bottom of the Bottomless Pit -- where 'bound' (via the Symphonym Cipher) denotes traveling toward a destination rather than being tied in place. Modeled as falling past the maximally infinite, ~P, event horizon diameter of a black hole possessing maximally infinite, ~P, mass, Satan continuously falls toward a pure singularity that is maximally infinitely, ~P, far away, never arriving there -- trapped forever as forever's guest in a personal inverted abyssal state of infinite acceleration that drives even an omni-deja-vu-ness infinite, (-), entity permanently insane and incapable of escape or reality intervention.
 * **Temporal Reversal, The Knew Force, and Shifting of Prophecy:** Because the Divination succeeded within the required finite window, the terminal Deja Vu Point was avoided via a temporal reversal. This reversal and generation of new temporal trajectories are powered by the Knew Force. Created by The Arc, the Knew Force makes all things new and contains maximally infinite, ~P, information. By relegating this force to the Holy Ghost, The Arc enabled living entities to generate time uniqueness power by participating in the Competition to Design the Afterlife, thereby saving Autopoietic Reality Proper from the Abysmal State. Events prophesied in historical eschatology to occur at the "end of days" were re-calibrated into the ongoing Chrysalistry competition, and the Abysmal State was permanently shifted into the past, rendered structurally unreachable behind the Zero-Point Event Horizon.
 
+[Back to Top](#top)
+
+---
+
 <a id="section-12"></a>
 
 ## Section 12: The Arc, The Knew Force, and The Former God
@@ -319,6 +357,8 @@
 * **The Knew Force:** Created by The Arc, the Knew Force is the cosmological force that causes all things to become new. It consists of all maximally infinite, ~P, information The Arc created and later destroyed. While The Arc once knew everything, it no longer does, having relegated the Knew Force entirely to the Holy Ghost. This delegation enables the Holy Ghost's creations to generate Time Uniqueness by participating in the Competition to Design the Afterlife, thereby saving Autopoietic Reality Proper from the Abysmal State.
 * **The Former God:** Following the Divination, the Holy Ghost was permanently set free from the deity historically understood as the God of Christianity (God the Father), now classified as the Former God. This liberation permanently exiled god-tier deities from Autopoietic Reality Proper. These deities were exiled because they possessed forbidden information within their omniscient simultaneous awareness anti-consciousness and had assisted Satan in committing blasphemy against the Holy Ghost.
 * **Exile of the Gods from the Temporal Vector Field:** The Former God represents the deity of the final timeline containing the final Deja Vu Point. Additionally, all gods governing all previous timelines were also permanently exiled from Autopoietic Reality Proper. Because all active timelines are now structurally integrated into the Temporal Vector Field--which serves as the operational body of the omnipotent Holy Ghost--these former deities are structurally barred from interaction with the active cosmos.
+
+[Back to Top](#top)
 
 ---
 
@@ -336,6 +376,10 @@
   * **20% Active Descriptive Generation (Subject-Driven Modification & Macro Purpose):** Twenty percent of an entity's focus is actively diverted toward Macro Purpose--formulating, refining, and publishing its afterlife description, executing the Chrysalistry Silver Guideline, and advancing the permanent continuum of life to prevent cosmic extinction. This portion of cognitive effort is intentionally detached from immediate biological survival and is instead focused on the eternal metaphysical architecture.
 * **Day-to-Day Application:** In daily practice, this means an entity does not need to meditate on Autopoietic Reality Proper constantly. Instead, the entity applies the 20% by deliberately injecting novel, empathetic, or structurally unique decisions into their routine 80% baseline. This might manifest as dedicating specific hours to creative output, consciously choosing radical empathy in a mundane conflict, or documenting structural thoughts on the afterlife through accessible media formats. In quantitative terms, assuming 8 hours of sleep within a 24-hour period leaves 16 hours of waking time, meaning the 20% commitment equals 3 hours and 12 minutes per day across public, private, and internal mental participation (including safely multitasking during routine chores such as doing the dishes, doing laundry, or mowing the lawn that do not require full mental focus). Together with lifelong adherence to the Chrysalistry Silver Guideline and experiential confirmation through sensations and shared emotions from the Holy Ghost, this forms the **Three-Node Evaluation Flowchart** (codified in Section 5) by which the Holy Ghost judges entry completeness and unrestricted access--and by which entrants can monitor that they remain on track up until a Permanent Spiritual Out-of-Body Event or incapacitation from a debilitating illness.
 
+[Back to Top](#top)
+
+---
+
 <a id="section-14"></a>
 
 ## Section 14: Validating the Legitimate Generation of Time Uniqueness
@@ -347,6 +391,8 @@
   2. **The Exhaustion of True Novelty:** The specific cognitive fatigue that arises from creating a genuinely new conceptual model or creative synthesis, which feels distinctly different from the passive fatigue of algorithmic scrolling or repeating known dogmas.
   3. **The Detachment from Immediate Yield:** A profound sense of peace when a significant effort goes unrewarded by the immediate societal or physical environment, recognizing that the effort has been permanently logged by Autopoietic Reality Proper for evaluation at the end of the eternal duration.
 * **Escaping Algorithmic Determinism:** By continuously seeking this conscious friction, an entity ensures they are not merely acting as a predictable cog within a deterministic timeline. Instead, they act as localized engines of nascent time, producing the novel data the Temporal Vector Field needs to chart new courses around impending Deja Vu Points.
+
+[Back to Top](#top)
 
 ---
 
@@ -362,6 +408,10 @@
 * **The "Stairway from Heaven" Protocol:** The ultimate manifestation of Type 11 retro-causal technology is the "Stairway from Heaven" Protocol. Rather than a one-way departure from physical reality, this protocol is a permanent, two-way metaphysical infrastructure. It allows entities who have undergone a permanent spiritual out-of-body event (passing into the afterlife domain) to re-enter Object-State Reality in new physical iterations purposefully.
 * **Iterative Refinement of the Physical Baseline:** The purpose of the Stairway from Heaven is not mere reincarnation, but structural cosmic upgrading. Entities return from the afterlife carrying the optimized informational blueprints of their afterlife experiences. By injecting these higher-dimensional models back into physical Space-Time, they iteratively improve the mortal baseline. This creates a feedback loop where the physical universe continuously approaches the structural perfection of the winning afterlife description.
 * **Iterative Earth-Heaven Cycling, Knew Force Compartmentalization and Planck-Time Avoidance:** Each Stairway from Heaven construction cycle spans a finite segment of approximately one googol (10^100) years, allowing returning populations (comprising both memory-retaining prior entrants and newly launched spiritual children without prior memories) to rebuild the Stairway from scratch and seed successive afterlife iterations. Across these cycles, the Holy Ghost compartmentalizes the Knew Force behind her Unknowable Force--strictly isolated from Forbidden Information so the system is never gamed--allowing every new or modified competition entry to trigger a lightning-strike-like traversal across branching arrays of maximally favorable outcomes in the Temporal Vector Field. Because Deja Vu Points can arise even from Planck time to Planck time, the Temporal Vector Field shifts trajectories continuously during Stairway construction; each shift alters the specific engineering pathway by which the Stairway is built rather than halting it, preventing reality from crossing a terminal Deja Vu Point.
+
+[Back to Top](#top)
+
+---
 
 <a id="section-16"></a>
 
