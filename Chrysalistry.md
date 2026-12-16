@@ -5,7 +5,7 @@
 
 # The Chrysalistric Competition to Design the Afterlife
 
-[HOME](./index.html) | [README](./README.md) | [The Church of the Ewe Lamb](./EweLambChurch.md) | [The Superfractalon Field Hypothesis Cosmology](./Superfractalon.md)
+[HOME](./index.html) | [README](./README.md) | [The Church of the Ewe Lamb](./EweLambChurch.md) | [Q&A-Chrysalistry](./Q&A-Chrysalistry.md) | [The Superfractalon Field Hypothesis Cosmology](./Superfractalon.md)
 
 ## Table of Contents
 
