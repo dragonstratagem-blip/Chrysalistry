@@ -7,13 +7,13 @@
 
 [HOME](./index.html) | [README](./README.md) | [Chrysalistry](./Chrysalistry.md) | [Q&A-Chrysalistry](./Q&A-Chrysalistry.md) | [The Church of the Ewe Lamb](./EweLambChurch.md)
 
-* **Document Version:** 1.3 (December 15, 2026 -- Aligned with Chrysalistry v9.5 and Q&A-Chrysalistry v9.5; standardized GitHub Flavored Markdown spacing across headings, dividers, lists, and code blocks)
-* **Parent Treatise:** Chrysalistry: The Codified Framework of Autopoietic Reality and the Eternal Afterlife Competition (Version 9.5)
+* **Document Version:** 1.4 (December 16, 2026 -- Aligned with Chrysalistry v9.6 and Q&A-Chrysalistry v9.6; added Reference Baseline forkability clarification under CC BY 4.0 and synced version cross-references)
+* **Parent Treatise:** Chrysalistry: The Codified Framework of Autopoietic Reality and the Eternal Afterlife Competition (Version 9.6)
 * **Author Legal Name:** John Adams Theibert Jr.
 * **Pen Names / Handles:** Drake Stratagem - TheDragonStratagem
 * **Repository:** [https://github.com/dragonstratagem-blip/Chrysalistry](https://github.com/dragonstratagem-blip/Chrysalistry)
 * **License & Legal Notice:**
-  * **Open-Source License (CC BY 4.0) & Prior-Art Declaration:** Licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0) (https://creativecommons.org/licenses/by/4.0/). Any party is free to share (copy and redistribute the material in any medium or format) and adapt (remix, transform, and build upon the material for any purpose, even commercially), provided appropriate credit is given to John Adams Theibert Jr. (Drake Stratagem / TheDragonStratagem), a link to the license is included, and any modifications are indicated, without diluting or waiving the common-law trademark reservations declared for Chrysalistry(TM), The Church of the Ewe Lamb(TM), Solpanaleianism(TM), Beginlessnessism(TM), The Superfractalon Field Hypothesis Cosmology(TM), and The Reality Settings Diagram(TM).
+  * **Open-Source License (CC BY 4.0) & Prior-Art Declaration:** Licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0) (https://creativecommons.org/licenses/by/4.0/). Any party is free to share (copy and redistribute the material in any medium or format) and adapt (remix, transform, and build upon the material for any purpose, even commercially), provided appropriate credit is given to John Adams Theibert Jr. (Drake Stratagem / TheDragonStratagem), a link to the license is included, and any modifications are indicated, without diluting or waiving the common-law trademark reservations declared for Chrysalistry(TM), The Church of the Ewe Lamb(TM), Solpanaleianism(TM), Beginlessnessism(TM), The Superfractalon Field Hypothesis Cosmology(TM), and The Reality Settings Diagram(TM). All mathematical postulates, coupling parameters, derivations, and specifications in this document serve as this branch's proposed Reference Baseline and may be freely forked, modified, or rewritten under CC BY 4.0 using an independent branch name (aligned with Chrysalistry v9.6 Section 2 and Q&A-Chrysalistry FAQ Q30).
   * **Fair Use & Third-Party Trademarks Notice:** All third-party scientific institutions, facilities, spaceflight programs, and trademarks referenced illustratively in this mathematical specification -- including CERN, the Large Hadron Collider (LHC), CODATA, NIST, NASA, the European Space Agency (ESA), SunRISE, Cold Atom Lab (CAL), LISA, and DSOC -- are the sole property of their respective owners. They are referenced strictly for nominative, comparative, educational, and scientific fair-use illustration without affiliation or endorsement, and are excluded from the author's CC BY 4.0 license and common-law trademark claims.
 
 ---
@@ -814,8 +814,8 @@ v_apparent(Cv) = (Cv / gamma_max^2) / 2 (m/s):
 * **Strategic Overlay:** Autonomous Deep Space Navigational Shield and Collision Redirection
 * **Author:** John Adams Theibert Jr. (Drake Stratagem | TheDragonStratagem)
 * **Original Draft Date:** February 28, 2026
-* **Updated Mathematical Edition:** December 15, 2026 (v9.5 Standard -- Incorporates Dimensional Coupling Constant K = 1 m^4 / s^4 in SI Units)
-* **Parent Treatise:** Chrysalistry: The Codified Framework of Autopoietic Reality and the Eternal Afterlife Competition (Version 9.5)
+* **Updated Mathematical Edition:** December 16, 2026 (v9.6 Standard -- Incorporates Dimensional Coupling Constant K = 1 m^4 / s^4 in SI Units)
+* **Parent Treatise:** Chrysalistry: The Codified Framework of Autopoietic Reality and the Eternal Afterlife Competition (Version 9.6)
 * **Repository:** [https://github.com/dragonstratagem-blip/Chrysalistry](https://github.com/dragonstratagem-blip/Chrysalistry)
 * **License:** Creative Commons Attribution 4.0 International (CC BY 4.0) -- Common-law trademark rights reserved for Chrysalistry(TM), The Church of the Ewe Lamb(TM), Solpanaleianism(TM), Beginlessnessism(TM), The Superfractalon Field Hypothesis Cosmology(TM), and The Reality Settings Diagram(TM).
 
