@@ -1,12 +1,14 @@
 ---
 ---
 
+<a id="top"></a>
+
 # The Superfractalon Field Hypothesis Cosmology (SFHC): Mathematical Specification
 
 [HOME](./index.html) | [README](./README.md) | [Chrysalistry](./Chrysalistry.md) | [The Church of the Ewe Lamb](./EweLambChurch.md)
 
-* **Document Version:** 1.2 (December 13, 2026 -- Nomenclature alignment to Actinic Intellect, trademark reservation alignment with Solpanaleianism(TM), variable disambiguation to m_planck in Section 10.2, GitHub Flavored Markdown divider fixes in Sections 2.3-2.4 and 2.7-3, and alignment with Chrysalistry v9.4)
-* **Parent Treatise:** Chrysalistry: The Codified Framework of Autopoietic Reality and the Eternal Afterlife Competition (Version 9.4)
+* **Document Version:** 1.3 (December 15, 2026 -- Aligned with Chrysalistry v9.5 and Q&A-Chrysalistry v9.5; standardized GitHub Flavored Markdown spacing across headings, dividers, lists, and code blocks)
+* **Parent Treatise:** Chrysalistry: The Codified Framework of Autopoietic Reality and the Eternal Afterlife Competition (Version 9.5)
 * **Author Legal Name:** John Adams Theibert Jr.
 * **Pen Names / Handles:** Drake Stratagem - TheDragonStratagem
 * **Repository:** [https://github.com/dragonstratagem-blip/Chrysalistry](https://github.com/dragonstratagem-blip/Chrysalistry)
@@ -15,6 +17,57 @@
   * **Fair Use & Third-Party Trademarks Notice:** All third-party scientific institutions, facilities, spaceflight programs, and trademarks referenced illustratively in this mathematical specification -- including CERN, the Large Hadron Collider (LHC), CODATA, NIST, NASA, the European Space Agency (ESA), SunRISE, Cold Atom Lab (CAL), LISA, and DSOC -- are the sole property of their respective owners. They are referenced strictly for nominative, comparative, educational, and scientific fair-use illustration without affiliation or endorsement, and are excluded from the author's CC BY 4.0 license and common-law trademark claims.
 
 ---
+
+## Table of Contents
+
+* [1. Declaration of the Dimensional Coupling Constant (K) and Dimensional Homogeneity](#section-1)
+* [2. Cross-System Dimensional Invariance Derivations](#section-2)
+  * [2.1 Baseline Reference in SI Units (m/s)](#section-2-1)
+  * [2.2 Worked Example in Miles per Hour (mi/hr)](#section-2-2)
+  * [2.3 Worked Example in Kilometers per Hour (km/hr)](#section-2-3)
+  * [2.4 Worked Example in US Customary / Imperial Units (ft/s)](#section-2-4)
+  * [2.5 Worked Example in CGS Units (cm/s)](#section-2-5)
+  * [2.6 Worked Example in Natural / Planck Units (Lp / Tp, where c = 1)](#section-2-6)
+  * [2.7 Cross-System Summary Table](#section-2-7)
+* [3. Quantum Speed (Vq) and Virtual Speed of Light (Cv) Duality](#section-3)
+  * [3.1 Maxwell's Electromagnetic Constants and Quantum Speed (Vq)](#section-3-1)
+  * [3.2 Virtual Speed of Light (Cv), gamma_max, and Dimensionless Duality Proof](#section-3-2)
+* [4. Relativistic Comparison with the Large Hadron Collider (LHC)](#section-4)
+  * [4.1 Apparent Speed from the Lorentz Duality Formula](#section-4-1)
+  * [4.2 Geometric Verification via CERN's Exact 26,659 m Tunnel Circumference](#section-4-2)
+* [5. Exact Relativistic Kinetic Energy and Accelerator Scaling (eVlhc vs. eVv)](#section-5)
+  * [5.1 Proton Energy at LHC Velocity (Vlhc)](#section-5-1)
+  * [5.2 Proton and Electron Energy at the Virtual Speed of Light (Cv = c - K / c^3)](#section-5-2)
+  * [5.3 Engineering Rationale for a Space-Based Linear Electron Accelerator](#section-5-3)
+* [6. Temporal Transit Horizon and Cryogenic Antimatter Generation](#section-6)
+  * [6.1 Laboratory Transit Horizon at Cv (179,209.2 Years)](#section-6-1)
+  * [6.2 Cryogenic Quantum-Speed Threshold (Ti) and Retro-Causal Antimatter Emission](#section-6-2)
+* [7. Regime Summary Comparison Table](#section-7)
+* [8. 100-Digit High-Precision Constants & Values](#section-8)
+* [9. Constellation Radio Array Observatory and Emergent Radio Photon Experiment](#section-9)
+  * [9.1 Abstract](#section-9-1)
+  * [9.2 Theoretical Derivation: Superfractalon Field Hypothesis Cosmology (SFHC)](#section-9-2)
+    * [9.2.1 Derivation of Quantum Speed (Vq) and Governing Field Equation](#section-9-2-1)
+    * [9.2.2 Velocity Superposition and the Diluminon](#section-9-2-2)
+    * [9.2.3 Derivation of Maximum Gamma Lorentz Transformation (Gamma_max)](#section-9-2-3)
+    * [9.2.4 Derivation of Imaginary Gamma (Gamma_i)](#section-9-2-4)
+  * [9.3 Mission Architecture and Synergy](#section-9-3)
+    * [9.3.1 Technical Configuration](#section-9-3-1)
+  * [9.4 Deep-Space Navigational Shield Proof-of-Concept](#section-9-4)
+  * [9.5 Logistics and Cost Estimate](#section-9-5)
+  * [9.6 Conclusion](#section-9-6)
+* [10. Cosmological Dark Energy Scaling Factor and Zero-Point Interface Parameter](#section-10)
+  * [10.1 Observed Cosmological Benchmark Constants (Planck / Standard Lambda-CDM)](#section-10-1)
+  * [10.2 Unregulated Planck Zero-Point Energy Density (rho_ZPE_Planck)](#section-10-2)
+  * [10.3 Dimensionless Dark Energy Scaling Factor (eta_DE)](#section-10-3)
+  * [10.4 Expressing the Interface Scaling Factor via SFHC Coupling Parameters (K and Vq)](#section-10-4)
+  * [10.5 Experimental Testing Parameter: Volumetric Zero-Point Interface Density (Phi_DE)](#section-10-5)
+
+[Back to Top](#top)
+
+---
+
+<a id="section-1"></a>
 
 ## 1. Declaration of the Dimensional Coupling Constant (K) and Dimensional Homogeneity
 
@@ -25,6 +78,7 @@ In uncoupled form, `1 / c^3` carries inverse cubic velocity dimensions (`[T]^3 /
 Vq = K / c^3
 
 where:
+
 * c is the speed of light in a vacuum (dimensions [L] / [T]).
 * K is the SFHC dimensional coupling constant, defined in SI base units as K = 1 m^4 / s^4 (dimensions [L]^4 / [T]^4).
 
@@ -38,9 +92,14 @@ K_new = K_SI * ((1 m in L_new)^4 / (1 s in T_new)^4)
 
 ---
 
+<a id="section-2"></a>
+
 ## 2. Cross-System Dimensional Invariance Derivations
 
+<a id="section-2-1"></a>
+
 ### 2.1 Baseline Reference in SI Units (m/s)
+
 In SI base units, the exact speed of light in a vacuum is c = 299,792,458 m/s and K = 1 m^4 / s^4.
 
 ```text
@@ -55,13 +114,17 @@ Vq = K / c^3
 
 ---
 
+<a id="section-2-2"></a>
+
 ### 2.2 Worked Example in Miles per Hour (mi/hr)
 
 Using exact international conversion definitions:
+
 * 1 mi = 5,280 ft = 5,280 * 0.3048 m = 1,609.344 m (so 1 m = 1 / 1,609.344 mi = 6.213711922373 * 10^-4 mi).
 * 1 hr = 3,600 s (so 1 s = 1 / 3,600 hr = 2.777777777778 * 10^-4 hr).
 
 Step A: Convert c into mi/hr
+
 ```text
 c_mph = c_si * ((1 mi / 1,609.344 m) / (1 hr / 3,600 s))
 ~> c_mph = (299,792,458 m/s) * (3,600 s/hr) * (1 mi / 1,609.344 m)
@@ -71,7 +134,9 @@ c_mph = c_si * ((1 mi / 1,609.344 m) / (1 hr / 3,600 s))
 ```
 
 Step B: Convert K into mi^4 / hr^4
+
 Because K carries dimensions [L]^4 / [T]^4, the length conversion factor is raised to the fourth power in the numerator and the time conversion factor is raised to the fourth power in the denominator:
+
 ```text
 K_mph = K_si * ((1 mi / 1,609.344 m)^4 / (1 hr / 3,600 s)^4)
 ~> K_mph = (1 m^4 / s^4) * ((6.213711922373 * 10^-4 mi/m)^4 / (2.777777777778 * 10^-4 hr/s)^4)
@@ -81,6 +146,7 @@ K_mph = K_si * ((1 mi / 1,609.344 m)^4 / (1 hr / 3,600 s)^4)
 ```
 
 Step C: Compute Vq in mi/hr
+
 ```text
 Vq_mph = K_mph / (c_mph)^3
 ~> Vq_mph = (25.03885483236 mi^4 / hr^4) / (6.706166293844 * 10^8 mi/hr)^3
@@ -92,6 +158,7 @@ Vq_mph = K_mph / (c_mph)^3
 ```
 
 Step D: Direct Physical Verification Against SI
+
 ```text
 Vq_check = Vq_si * (3,600 s/hr) * (1 mi / 1,609.344 m)
 ~> Vq_check = (3.711401092197 * 10^-26 m/s) * (2.236936292054 (mi * s) / (m * hr))
@@ -99,19 +166,26 @@ Vq_check = Vq_si * (3,600 s/hr) * (1 mi / 1,609.344 m)
 ```
 
 Step E: Error Without K (Uncoupled 1 / c^3)
+
 ```text
 Vq_broken = 1 / (c_mph)^3
 ~> Vq_broken = 1 / (6.706166293844 * 10^8 mi/hr)^3
 ~> Vq_broken = 1 / (3.015941792923 * 10^26 mi^3 / hr^3)
 ~> Vq_broken = 3.315713858757 * 10^-27 hr^3 / mi^3
 ```
+
 Omitting K produces inverted cubic units (hr^3 / mi^3) and understates the physical speed by a factor of K_mph = 25.03885483236.
 
+[Back to Top](#top)
+
 ---
+
+<a id="section-2-3"></a>
 
 ### 2.3 Worked Example in Kilometers per Hour (km/hr)
 
 Using exact metric and time conversion definitions:
+
 * 1 km = 1,000 m (so 1 m = 1 / 1,000 km = 1.0 * 10^-3 km).
 * 1 hr = 3,600 s (so 1 s = 1 / 3,600 hr = 2.777777777778 * 10^-4 hr).
 
@@ -169,11 +243,15 @@ Vq_broken = 1 / (c_kmh)^3
 Omitting K produces inverted cubic units (hr^3 / km^3) and understates the physical speed by an exact factor of K_kmh = 3.6^4 = 167.9616.
 
 ---
+
+<a id="section-2-4"></a>
+
 ### 2.4 Worked Example in US Customary / Imperial Units (ft/s)
 
 Using the exact international foot definition (1 ft = 0.3048 m, so 1 m = 1 / 0.3048 ft = 3.280839895013 ft):
 
 Step A: Convert c into ft/s
+
 ```text
 c_imp = c_si * (1 ft / 0.3048 m)
 ~> c_imp = (299,792,458 m/s) * (3.280839895013 ft/m)
@@ -182,6 +260,7 @@ c_imp = c_si * (1 ft / 0.3048 m)
 ```
 
 Step B: Convert K into ft^4 / s^4
+
 ```text
 K_imp = K_si * (1 ft / 0.3048 m)^4
 ~> K_imp = (1 m^4 / s^4) * (3.280839895013 ft/m)^4
@@ -191,6 +270,7 @@ K_imp = K_si * (1 ft / 0.3048 m)^4
 ```
 
 Step C: Compute Vq in ft/s
+
 ```text
 Vq_imp = K_imp / (c_imp)^3
 ~> Vq_imp = (115.861767458952 ft^4 / s^4) / (983,571,056.430446 ft/s)^3
@@ -202,6 +282,7 @@ Vq_imp = K_imp / (c_imp)^3
 ```
 
 Step D: Direct Physical Verification Against SI
+
 ```text
 Vq_check = Vq_si * (1 ft / 0.3048 m)
 ~> Vq_check = (3.711401092197 * 10^-26 m/s) * (3.280839895013 ft/m)
@@ -209,21 +290,28 @@ Vq_check = Vq_si * (1 ft / 0.3048 m)
 ```
 
 Step E: Error Without K (Uncoupled 1 / c^3)
+
 ```text
 Vq_broken = 1 / (c_imp)^3
 ~> Vq_broken = 1 / (983,571,056.430446 ft/s)^3
 ~> Vq_broken = 1 / (9.515184655125 * 10^26 ft^3 / s^3)
 ~> Vq_broken = 1.050951753691 * 10^-27 s^3 / ft^3
 ```
+
 Omitting K yields inverse cubic units (s^3 / ft^3) and understates the true speed by a factor of K_imp = (1 / 0.3048)^4 = 115.861767458952.
 
+[Back to Top](#top)
+
 ---
+
+<a id="section-2-5"></a>
 
 ### 2.5 Worked Example in CGS Units (cm/s)
 
 Using the exact centimeter-gram-second conversion (1 m = 100 cm):
 
 Step A: Convert c into cm/s
+
 ```text
 c_cgs = c_si * (100 cm / 1 m)
 ~> c_cgs = (299,792,458 m/s) * (100 cm/m)
@@ -231,6 +319,7 @@ c_cgs = c_si * (100 cm / 1 m)
 ```
 
 Step B: Convert K into cm^4 / s^4
+
 ```text
 K_cgs = K_si * (100 cm / 1 m)^4
 ~> K_cgs = (1 m^4 / s^4) * (1.0 * 10^8 cm^4 / m^4)
@@ -238,6 +327,7 @@ K_cgs = K_si * (100 cm / 1 m)^4
 ```
 
 Step C: Compute Vq in cm/s
+
 ```text
 Vq_cgs = K_cgs / (c_cgs)^3
 ~> Vq_cgs = (1.0 * 10^8 cm^4 / s^4) / (2.99792458 * 10^10 cm/s)^3
@@ -248,6 +338,7 @@ Vq_cgs = K_cgs / (c_cgs)^3
 ```
 
 Step D: Direct Physical Verification and Uncoupled Error
+
 ```text
 Vq_check = (3.711401092197 * 10^-26 m/s) * (100 cm/m)
 ~> Vq_check = 3.711401092197 * 10^-24 cm/s
@@ -255,15 +346,19 @@ Vq_check = (3.711401092197 * 10^-26 m/s) * (100 cm/m)
 Vq_broken = 1 / (2.99792458 * 10^10 cm/s)^3
 ~> Vq_broken = 3.711401092197 * 10^-32 s^3 / cm^3
 ```
+
 Omitting K understates the physical speed by a factor of K_cgs = 100^4 = 1.0 * 10^8.
 
 ---
+
+<a id="section-2-6"></a>
 
 ### 2.6 Worked Example in Natural / Planck Units (Lp / Tp, where c = 1)
 
 In Planck units, length is measured in Planck lengths (Lp) and time is measured in Planck times (Tp), normalized so that c = 1 Lp / Tp.
 
 Step A: Derive Planck Base Units from SI Constants
+
 Using c_SI = 299,792,458 m/s, hbar = h / (2 * pi) = 1.054571817646 * 10^-34 J*s, and G = 6.67430 * 10^-11 m^3 / (kg * s^2):
 
 ```text
@@ -282,6 +377,7 @@ Tp = sqrt((hbar * G) / (c_si)^5) = Lp / c_si
 ```
 
 Step B: Verify c = 1 Lp / Tp and Convert K into Lp^4 / Tp^4
+
 ```text
 c_planck = c_si * ((6.187142405677 * 10^34 Lp/m) / (1.854858629794 * 10^43 Tp/s))
 ~> c_planck = (299,792,458) * (3.335640951982 * 10^-9) * (Lp / Tp)
@@ -291,7 +387,9 @@ K_planck = K_si * ((6.187142405677 * 10^34 Lp/m)^4 / (1.854858629794 * 10^43 Tp/
 ~> K_planck = (1 m^4 / s^4) * ((1.465421737124 * 10^139 Lp^4/m^4) / (1.183705116483 * 10^173 Tp^4/s^4))
 ~> K_planck = 1.237990147236 * 10^-34 Lp^4 / Tp^4
 ```
+
 Because Lp / Tp = c_SI, K_planck simplifies analytically to 1 / (c_SI)^4:
+
 ```text
 K_planck = (1 / (299,792,458)^4) * (Lp^4 / Tp^4)
 ~> K_planck = (1 / (8.077608713062 * 10^33)) * (Lp^4 / Tp^4)
@@ -299,6 +397,7 @@ K_planck = (1 / (299,792,458)^4) * (Lp^4 / Tp^4)
 ```
 
 Step C: Compute Vq in Planck Units (Lp / Tp)
+
 ```text
 Vq_planck = K_planck / (c_planck)^3
 ~> Vq_planck = (1.237990147236 * 10^-34 Lp^4 / Tp^4) / (1.000000000000 Lp / Tp)^3
@@ -308,6 +407,7 @@ Vq_planck = K_planck / (c_planck)^3
 ```
 
 Step D: Direct Physical Verification Against SI and Planck Cube Equivalence
+
 ```text
 Vq_check = Vq_si * ((6.187142405677 * 10^34 Lp/m) / (1.854858629794 * 10^43 Tp/s))
 ~> Vq_check = (3.711401092197 * 10^-26 m/s) * (3.335640951982 * 10^-9 (Lp * s) / (m * Tp))
@@ -317,9 +417,14 @@ t_q_raw = (Lp)^3 = (1.616255024424 * 10^-35)^3 = 4.222111166502 * 10^-105
 l_q_raw = (Tp)^3 = (5.391246448314 * 10^-44)^3 = 1.566994799473 * 10^-130
 l_q_raw / t_q_raw = 3.711401092197 * 10^-26 = 1 / (c_si)^3
 ```
+
 Without K, evaluating 1 / c^3 at c = 1 Lp / Tp yields 1.0 Tp^3 / Lp^3 (dimensionally inverted and numerically equal to the speed of light c itself, overstating Vq by a factor of c_SI^4 = 8.077608713062 * 10^33). Including K preserves the exact physical hierarchy Vq = 1.237990147236 * 10^-34 c in all unit systems.
 
+[Back to Top](#top)
+
 ---
+
+<a id="section-2-7"></a>
 
 ### 2.7 Cross-System Summary Table
 
@@ -332,18 +437,29 @@ Without K, evaluating 1 / c^3 at c = 1 Lp / Tp yields 1.0 Tp^3 / Lp^3 (dimension
 | **CGS (cm, s)** | `2.99792458 * 10^10 cm/s` | `1.0 * 10^8 cm^4 / s^4` | `3.711401092197 * 10^-24 cm/s` | `3.711401092197 * 10^-32 s^3/cm^3` | `1.0 * 10^8` (`100^4`) |
 | **Planck (Lp, Tp)** | `1 Lp / Tp` | `1.237990147236 * 10^-34 Lp^4 / Tp^4` | `1.237990147236 * 10^-34 Lp / Tp` | `1.0 Tp^3 / Lp^3` | `8.077608713062 * 10^33` (`c_si^4`) |
 
+[Back to Top](#top)
+
 ---
+
+<a id="section-3"></a>
 
 ## 3. Quantum Speed (Vq) and Virtual Speed of Light (Cv) Duality
 
 If a particle or object is accelerated to the **virtual speed of light (Cv)**, the relativistic Lorentz transformations of space and time (time dilation and length contraction) cause that object to appear from our laboratory reference frame to be moving at the **quantum speed (Vq)**.
 
 To compute this apparent speed directly from Cv:
+
 1. Take the virtual speed of light (Cv).
 2. Divide Cv by the square of the proposed maximum finite Lorentz transformation (gamma_max = 6.355158815113 * 10^16).
 3. Divide that quotient by 2.
 
 The resulting value equals Vq, the apparent velocity of an object traveling at Cv as observed from our inertial reference frame.
+
+[Back to Top](#top)
+
+---
+
+<a id="section-3-1"></a>
 
 ### 3.1 Maxwell's Electromagnetic Constants and Quantum Speed (Vq)
 
@@ -380,6 +496,12 @@ d = Vq * t
 ~> d = 1.170427 * 10^-9 m
 ~> d = 1.17 nm
 ```
+
+[Back to Top](#top)
+
+---
+
+<a id="section-3-2"></a>
 
 ### 3.2 Virtual Speed of Light (Cv), gamma_max, and Dimensionless Duality Proof
 
@@ -431,7 +553,11 @@ v_apparent = (Cv / (gamma_max)^2) / 2
 
 Because the residual term -((3 * Vq^2) / (2 * c)) + (Vq^3 / (2 * c^2)) = -6.892017 * 10^-60 m/s is 34 orders of magnitude smaller than Vq, v_apparent and Vq agree to 34 significant figures. *(See Section 8 for the full 100-digit expansions.)*
 
+[Back to Top](#top)
+
 ---
+
+<a id="section-4"></a>
 
 ## 4. Relativistic Comparison with the Large Hadron Collider (LHC)
 
@@ -442,6 +568,12 @@ Vlhc = c * 0.999999991
 ~> Vlhc = (299,792,458 m/s) * 0.999999991
 ~> Vlhc = 299,792,455.302 m/s
 ```
+
+[Back to Top](#top)
+
+---
+
+<a id="section-4-1"></a>
 
 ### 4.1 Apparent Speed from the Lorentz Duality Formula
 
@@ -462,6 +594,12 @@ v_apparent_lhc = (Vlhc / (gamma_lhc)^2) / 2
 ~> v_apparent_lhc = (5.39599992716 m/s) / 2
 ~> v_apparent_lhc = 2.69799996 m/s
 ```
+
+[Back to Top](#top)
+
+---
+
+<a id="section-4-2"></a>
 
 ### 4.2 Geometric Verification via CERN's Exact 26,659 m Tunnel Circumference
 
@@ -494,11 +632,21 @@ v_geom_lhc = L_contracted / t_dilated
 
 Using CERN's exact 26,659 m circumference (rather than a rounded 17-mile = 27,358.848 m approximation) reconciles v_geom_lhc and v_apparent_lhc to within 0.004%.
 
+[Back to Top](#top)
+
 ---
+
+<a id="section-5"></a>
 
 ## 5. Exact Relativistic Kinetic Energy and Accelerator Scaling (eVlhc vs. eVv)
 
 To evaluate beam energy without Newtonian 1/2 truncation errors, we apply the exact relativistic kinetic energy equation E_k = (gamma - 1) * m * c^2, using CODATA rest masses (mp = 1.67262192369 * 10^-27 kg for protons; me = 9.1093837015 * 10^-31 kg for electrons) and the exact 2019 SI elementary charge (1 eV = 1.602176634 * 10^-19 J).
+
+[Back to Top](#top)
+
+---
+
+<a id="section-5-1"></a>
 
 ### 5.1 Proton Energy at LHC Velocity (Vlhc)
 
@@ -514,6 +662,8 @@ eVlhc_exact = Klhc_exact / eV
 ```
 
 This matches the LHC's 7 TeV (7 * 10^12 eV) single-beam operational benchmark.
+
+<a id="section-5-2"></a>
 
 ### 5.2 Proton and Electron Energy at the Virtual Speed of Light (Cv = c - K / c^3)
 
@@ -558,13 +708,21 @@ Power_Ratio_electron = eVv_electron_exact / (7 * 10^12 eV)
 ~> Power_Ratio_electron = 4.639256 * 10^9   (4.64 billion times the 7 TeV LHC beam)
 ```
 
+<a id="section-5-3"></a>
+
 ### 5.3 Engineering Rationale for a Space-Based Linear Electron Accelerator
 
 In relativistic electrodynamics, synchrotron radiation power scales as P proportional to E^4 / (m^4 * R^2). A circular synchrotron cannot practically contain ultra-relativistic electrons near Cv because extreme bending magnetic fields induce catastrophic radiative energy loss and centrifugal containment loads. A **space-based linear electron accelerator** eliminates bending magnets entirely, dedicating electromagnetic field energy strictly to longitudinal acceleration along an unobstructed vacuum baseline.
 
+[Back to Top](#top)
+
 ---
 
+<a id="section-6"></a>
+
 ## 6. Temporal Transit Horizon and Cryogenic Antimatter Generation
+
+<a id="section-6-1"></a>
 
 ### 6.1 Laboratory Transit Horizon at Cv (179,209.2 Years)
 
@@ -586,6 +744,8 @@ t_wait_yr = t_wait_s / 31,536,000
 
 While the particle reaches the end of a 26,659 m linear path almost simultaneously with a vacuum photon in its own proper frame, an external laboratory observer would wait over 179,209.2 years to detect its arrival -- requiring deep-space linear trajectories in heliocentric orbit compensated for solar and galactic orbital drift.
 
+<a id="section-6-2"></a>
+
 ### 6.2 Cryogenic Quantum-Speed Threshold (Ti) and Retro-Causal Antimatter Emission
 
 Because a particle moving at Cv exhibits an apparent laboratory velocity equal to Vq = K / c^3, SFHC proposes accessing this duality from the ultra-cold low-velocity limit rather than by high-energy acceleration. Cooling bosonic liquid helium (Helium-4) down to the **Time Inversion Temperature (Ti)** -- where classical thermal energy equates to the kinetic energy of a Planck mass (m_planck = 2.176434 * 10^-8 kg) moving at Vq = K / c^3:
@@ -602,7 +762,11 @@ is hypothesized to drive the condensate into a coherent quantum-speed state.
 
 * **SFHC Zero-Point Suppression & Temporal Inversion Postulate:** In standard Bose-Einstein condensates (BECs) below 2.17 K, Heisenberg zero-point confinement energy (E_0 ~= hbar^2 / (2 * m * L^2)) keeps atomic speeds far above Vq. SFHC posits an active field-decompression and zero-point suppression regime at Ti = 7.237971 * 10^-37 K in which bosonic Helium-4 atoms collapse into a single spatial locus (Delta_x -> 0) moving collectively at Vq. By the Heisenberg Uncertainty Principle (Delta_x * Delta_p >= hbar / 2), pinning position uncertainty (Delta_x -> 0) drives momentum uncertainty (Delta_p -> infinity) beyond the Cv relativistic barrier. Rather than accelerating superluminally forward in time, the excess momentum triggers **sub-quantum temporal inversion**: time-reversed matter (**antimatter**) generated along the condensate's future worldline propagates backward in time into our present reference frame along the predicted trajectory.
 
+[Back to Top](#top)
+
 ---
+
+<a id="section-7"></a>
 
 ## 7. Regime Summary Comparison Table
 
@@ -614,6 +778,8 @@ is hypothesized to drive the condensate into a coherent quantum-speed state.
 | **Cryogenic Limit (Ti)** | Helium-4 BEC (7.24 * 10^-37 K) | `3.711 * 10^-26 m/s` (`Vq`) | `1 + 7.66 * 10^-69` | `~0 J` (`Ti = 7.238 * 10^-37 K`) | `3.711 * 10^-26 m/s` (`Vq`) |
 
 ---
+
+<a id="section-8"></a>
 
 ## 8. 100-Digit High-Precision Constants & Values
 
@@ -633,7 +799,11 @@ v_apparent(Cv) = (Cv / gamma_max^2) / 2 (m/s):
 3.7114010921969839287087401139624726149383698874121922386791618015558395821482195309838704331982338827 * 10^-26
 ```
 
+[Back to Top](#top)
+
 ---
+
+<a id="section-9"></a>
 
 ## 9. Constellation Radio Array Observatory and Emergent Radio Photon Experiment
 
@@ -644,12 +814,16 @@ v_apparent(Cv) = (Cv / gamma_max^2) / 2 (m/s):
 * **Strategic Overlay:** Autonomous Deep Space Navigational Shield and Collision Redirection
 * **Author:** John Adams Theibert Jr. (Drake Stratagem | TheDragonStratagem)
 * **Original Draft Date:** February 28, 2026
-* **Updated Mathematical Edition:** December 13, 2026 (v9.4 Standard -- Incorporates Dimensional Coupling Constant K = 1 m^4 / s^4 in SI Units)
-* **Parent Treatise:** Chrysalistry: The Codified Framework of Autopoietic Reality and the Eternal Afterlife Competition (Version 9.4)
+* **Updated Mathematical Edition:** December 15, 2026 (v9.5 Standard -- Incorporates Dimensional Coupling Constant K = 1 m^4 / s^4 in SI Units)
+* **Parent Treatise:** Chrysalistry: The Codified Framework of Autopoietic Reality and the Eternal Afterlife Competition (Version 9.5)
 * **Repository:** [https://github.com/dragonstratagem-blip/Chrysalistry](https://github.com/dragonstratagem-blip/Chrysalistry)
 * **License:** Creative Commons Attribution 4.0 International (CC BY 4.0) -- Common-law trademark rights reserved for Chrysalistry(TM), The Church of the Ewe Lamb(TM), Solpanaleianism(TM), Beginlessnessism(TM), The Superfractalon Field Hypothesis Cosmology(TM), and The Reality Settings Diagram(TM).
 
+[Back to Top](#top)
+
 ---
+
+<a id="section-9-1"></a>
 
 ### 9.1 Abstract
 
@@ -680,6 +854,7 @@ K_planck = (1 / (c_si)^4) * (Lp^4 / Tp^4)
 ~> K_planck = (1 / (8.077609 * 10^33)) * (Lp^4 / Tp^4)
 ~> K_planck = 1.237990 * 10^-34 Lp^4 / Tp^4
 ```
+
 Substituting K_planck and c_planck = 1 Lp / Tp into Vq = K / c^3 confirms that the Quantum Speed remains invariant in natural Planck units:
 
 ```text
@@ -690,6 +865,8 @@ Vq_planck = K_planck / (c_planck)^3
 
 ---
 
+<a id="section-9-2"></a>
+
 ### 9.2 Theoretical Derivation: Superfractalon Field Hypothesis Cosmology (SFHC)
 
 At the outset of this mathematical formulation, the SFHC **dimensional coupling constant K** is defined in SI base units as unity:
@@ -699,6 +876,8 @@ K = 1 m^4 / s^4   (in SI base units, numerical magnitude = 1)
 ```
 
 Carrying dimensions [L]^4 / [T]^4, K bridges the Planck-scale cubic-to-linear spatio-temporal reciprocity (L^3 <-> T and T^3 <-> L) to macroscopic velocity ([L] / [T]) and keeps every derived kinematic ratio dimensionally consistent and invariant across SI, Imperial, CGS, and natural Planck unit systems.
+
+<a id="section-9-2-1"></a>
 
 #### 9.2.1 Derivation of Quantum Speed (Vq) and Governing Field Equation
 
@@ -774,6 +953,12 @@ Vq = K / c^3
 
 *(Note: In Planck units where c = 1 Lp / Tp and K_planck = 1.237990147236 * 10^-34 Lp^4 / Tp^4, this evaluates identically to Vq = 1.237990147236 * 10^-34 Lp / Tp, or 1.237990147236 * 10^-34 c.)*
 
+[Back to Top](#top)
+
+---
+
+<a id="section-9-2-2"></a>
+
 #### 9.2.2 Velocity Superposition and the Diluminon
 
 The Emergent Radio Photon (ERP) contains a **Diluminon** superposition with two velocity components separated from c by the unit-invariant Quantum Speed Vq = K / c^3:
@@ -784,6 +969,12 @@ Imaginary Speed of Light (Ci) = c + Vq = c + (K / c^3)
 ```
 
 Because both c and K / c^3 carry velocity dimensions ([L] / [T]), Cv and Ci are dimensionally homogeneous in every unit system.
+
+[Back to Top](#top)
+
+---
+
+<a id="section-9-2-3"></a>
 
 #### 9.2.3 Derivation of Maximum Gamma Lorentz Transformation (Gamma_max)
 
@@ -834,6 +1025,12 @@ Delta_t = d / Vqe
 ~> Delta_t = 5.25 attoseconds
 ```
 
+[Back to Top](#top)
+
+---
+
+<a id="section-9-2-4"></a>
+
 #### 9.2.4 Derivation of Imaginary Gamma (Gamma_i)
 
 For the superluminal diluminon component where v = Ci = c + Vq = c + (K / c^3):
@@ -858,7 +1055,11 @@ Gamma_i ~= 1 / sqrt(-2 * Vq / c)
 
 The presence of the imaginary unit i = sqrt(-1) indicates an imaginary Lorentz transformation vector field. This field is induced by the sinusoidal translation of Diluminons along the transverse path of a photon.
 
+[Back to Top](#top)
+
 ---
+
+<a id="section-9-3"></a>
 
 ### 9.3 Mission Architecture and Synergy
 
@@ -869,6 +1070,12 @@ The mission architecture is a cost-effective consolidation of the following inte
 * **ESA LISA:** Improves upon 2D triangular geometry by utilizing a 3D Tetrahedron for full spatial resolution.
 * **NASA DSOC:** Utilizes 2.0 Gbps optical laser links for high-volume deep-space data transmission.
 
+[Back to Top](#top)
+
+---
+
+<a id="section-9-3-1"></a>
+
 #### 9.3.1 Technical Configuration
 
 * **Four Identical Clones:** Each spacecraft carries a pico-Kelvin SQUID array, a BEC trigger, and Attosecond Laser synchronization clocks.
@@ -876,6 +1083,8 @@ The mission architecture is a cost-effective consolidation of the following inte
 * **Baseline:** The array maintains a variable baseline adjustable down to 1/4 wavelength for near-field Diluminon measurements.
 
 ---
+
+<a id="section-9-4"></a>
 
 ### 9.4 Deep-Space Navigational Shield Proof-of-Concept
 
@@ -887,6 +1096,8 @@ The tetrahedral constellation provides the core infrastructure for a permanent s
 
 ---
 
+<a id="section-9-5"></a>
+
 ### 9.5 Logistics and Cost Estimate
 
 * **R&D / Manufacturing:** $2.7 Billion USD
@@ -894,17 +1105,31 @@ The tetrahedral constellation provides the core infrastructure for a permanent s
 * **Operations and Maintenance (15 Years):** $1.9 Billion USD
 * **Total Lifecycle Cost:** $5.6 Billion USD
 
+[Back to Top](#top)
+
 ---
+
+<a id="section-9-6"></a>
 
 ### 9.6 Conclusion
 
 The Constellation Radio Array Observatory and Emergent Radio Photon Experiment bridges the gap between fundamental quantum physics and practical interplanetary safety. By utilizing the Mars L1 Lagrange Point as a radio-quiet sanctuary -- and anchoring its theoretical kinematics with the SI dimensional coupling constant K = 1 m^4 / s^4 -- the mission will either verify the SFHC-predicted 5.25 attosecond transit time across 100,000 km or establish a definitive empirical map of entanglement velocity, while providing the navigational security required for future autonomous space networks.
 
+[Back to Top](#top)
+
 ---
+
+<a id="section-10"></a>
 
 ## 10. Cosmological Dark Energy Scaling Factor and Zero-Point Interface Parameter
 
 To connect the Superfractalon Field Hypothesis Cosmology (SFHC) dimensional coupling constant (K = 1 m^4 / s^4) and Quantum Speed (Vq = K / c^3) to observed cosmic acceleration, we derive the dimensionless Dark Energy Interface Scaling Factor (eta_DE) and the Volumetric Porosity Interface Parameter (Phi_DE) by equating the SFHC coupled vacuum stress-energy density to the observed cosmological constant energy density (rho_Lambda).
+
+[Back to Top](#top)
+
+---
+
+<a id="section-10-1"></a>
 
 ### 10.1 Observed Cosmological Benchmark Constants (Planck / Standard Lambda-CDM)
 
@@ -931,6 +1156,12 @@ rho_Lambda = rho_Lambda_mass * c^2
 ~> rho_Lambda = 5.253777 * 10^-10 J / m^3   (or Pa)
 ```
 
+[Back to Top](#top)
+
+---
+
+<a id="section-10-2"></a>
+
 ### 10.2 Unregulated Planck Zero-Point Energy Density (rho_ZPE_Planck)
 
 Summing quantum field theory zero-point vacuum fluctuations up to the Planck cutoff scale (Lp = 1.616255 * 10^-35 m, m_planck = 2.176434 * 10^-8 kg) yields the unregulated Planck vacuum energy density (rho_ZPE_Planck):
@@ -941,6 +1172,12 @@ rho_ZPE_Planck = (m_planck * c^2) / (Lp^3) = c^7 / (hbar * G^2)
 ~> rho_ZPE_Planck = (1.956082 * 10^9 J) / (4.222111 * 10^-105 m^3)
 ~> rho_ZPE_Planck = 4.632948 * 10^113 J / m^3
 ```
+
+[Back to Top](#top)
+
+---
+
+<a id="section-10-3"></a>
 
 ### 10.3 Dimensionless Dark Energy Scaling Factor (eta_DE)
 
@@ -953,6 +1190,12 @@ eta_DE = rho_Lambda / rho_ZPE_Planck
 ```
 
 This ~1.134 * 10^-123 factor represents the exact suppression ratio required between Planck-scale zero-point vacuum fluctuations and the observed cosmological constant (corresponding to the standard ~123 orders of magnitude cosmological constant hierarchy).
+
+[Back to Top](#top)
+
+---
+
+<a id="section-10-4"></a>
 
 ### 10.4 Expressing the Interface Scaling Factor via SFHC Coupling Parameters (K and Vq)
 
@@ -977,6 +1220,12 @@ alpha_p = eta_DE / (beta_q)^3
 
 eta_DE = alpha_p * (K / c^4)^3 = 1.134003 * 10^-123
 ```
+
+[Back to Top](#top)
+
+---
+
+<a id="section-10-5"></a>
 
 ### 10.5 Experimental Testing Parameter: Volumetric Zero-Point Interface Density (Phi_DE)
 
@@ -1004,4 +1253,7 @@ Any experimental cavity measurement bounding anomalous vacuum energy density bel
 
 ---
 
-[HOME](./index.html) | [README](./README.md)
+[Back to Top](#top) | [HOME](./index.html) | [README](./README.md)
+
+
+
