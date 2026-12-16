@@ -5,7 +5,7 @@
 
 # The Superfractalon Field Hypothesis Cosmology (SFHC): Mathematical Specification
 
-[HOME](./index.html) | [README](./README.md) | [Chrysalistry](./Chrysalistry.md) | [The Church of the Ewe Lamb](./EweLambChurch.md)
+[HOME](./index.html) | [README](./README.md) | [Chrysalistry](./Chrysalistry.md) | [Q&A-Chrysalistry](./Q&A-Chrysalistry.md) | [The Church of the Ewe Lamb](./EweLambChurch.md)
 
 * **Document Version:** 1.3 (December 15, 2026 -- Aligned with Chrysalistry v9.5 and Q&A-Chrysalistry v9.5; standardized GitHub Flavored Markdown spacing across headings, dividers, lists, and code blocks)
 * **Parent Treatise:** Chrysalistry: The Codified Framework of Autopoietic Reality and the Eternal Afterlife Competition (Version 9.5)
@@ -1253,7 +1253,7 @@ Any experimental cavity measurement bounding anomalous vacuum energy density bel
 
 ---
 
-[Back to Top](#top) | [HOME](./index.html) | [README](./README.md) 
+[Back to Top](#top) | [HOME](./index.html) | [README](./README.md)
 
 
 
