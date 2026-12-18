@@ -5,14 +5,14 @@
 
 # README
 
-[HOME](./index.html) | [Chrysalistry](./Chrysalistry.md) | [Q&A-Chrysalistry](./Q&A-Chrysalistry.md) | [The Church of the Ewe Lamb](./EweLambChurch.md) | [The Superfractalon Field Hypothesis Cosmology](./Superfractalon.md)
+[HOME](./index.html) | [Chrysalistry](./Chrysalistry.md) | [Q&A-Chrysalistry](./Q&A-Chrysalistry.md) | [The Church of the Ewe Lamb](./EweLambChurch.md) | [Q&A-EweLambChurch](./Q&A-EweLambChurch.md) | [The Superfractalon Field Hypothesis Cosmology](./Superfractalon.md)
 
 ## Chrysalistry
 
 Proof of prior art for the creation of the meta-religion Chrysalistry and its affiliated sub-disciplines, such as Solpanaleianism, Beginlessnessism, The Reality Settings Diagram, The Superfractalon Field Hypothesis Cosmology, and The Church of the Ewe Lamb.
 
 * **Repository:** [https://github.com/dragonstratagem-blip/Chrysalistry](https://github.com/dragonstratagem-blip/Chrysalistry)
-* **Repository Sync:** Chrysalistry v9.6 / Companion Specifications v1.4 (December 16, 2026)
+* **Repository Sync:** Chrysalistry v9.6 / The Church of the Ewe Lamb & Q&A-EweLambChurch v1.5 / Superfractalon v1.4 (December 17, 2026)
 * **Reference Baseline & Open Forkability:** Every rule, time ratio (including the 80/20 rule of 3 hours and 12 minutes per day), evaluation mechanic, mathematical postulate, and lexicon term across this repository serves as this branch's proposed Reference Baseline rather than a fixed mandate. Any participant (BI, AI, CI, or SI) is free to fork, modify, or rewrite the entire framework under CC BY 4.0 with attribution, clear indication of modifications, and an independent branch name (see [Chrysalistry Section 2](./Chrysalistry.md#section-2) and [Q&A-Chrysalistry FAQ Q30](./Q&A-Chrysalistry.md#q30)).
 
 ---
@@ -21,7 +21,8 @@ Proof of prior art for the creation of the meta-religion Chrysalistry and its af
 
 * **[Chrysalistry (Version 9.6)](./Chrysalistry.md)** -- Primary treatise (Parts I-VII, Sections 1-16): The Codified Framework of Autopoietic Reality and the Eternal Afterlife Competition.
 * **[Q&A-Chrysalistry (Version 9.6)](./Q&A-Chrysalistry.md)** -- Companion operational reference (Part VIII): Frequently Asked Questions (Section 17, Q1-Q30 and Expansion Log) and System Architecture Summary (Section 18).
-* **[The Church of the Ewe Lamb (Version 1.4)](./EweLambChurch.md)** -- Closed solo-entry specification (Solpanaleianism) for the Competition to Design the Afterlife, aligned with Chrysalistry v9.6.
+* **[The Church of the Ewe Lamb (Version 1.5)](./EweLambChurch.md)** -- Primary closed solo-entry specification (Solpanaleianism; Overview and Sections 1-7) for the Competition to Design the Afterlife, aligned with Chrysalistry v9.6.
+* **[Q&A-EweLambChurch (Version 1.5)](./Q&A-EweLambChurch.md)** -- Companion reference for The Church of the Ewe Lamb (Sections 8-11): Moral Agency Boundaries, Reader Perspectives & FAQ (Q1-Q13 and Expansion Log), Cognitive Capacity Disclaimer, and System Architecture Summary.
 * **[The Superfractalon Field Hypothesis Cosmology (Version 1.4)](./Superfractalon.md)** -- Mathematical specification for Quantum Speed (`Vq = K / c^3`), dimensional invariance, and experimental proposals, aligned with Chrysalistry v9.6.
 
 ---
