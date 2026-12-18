@@ -22,7 +22,7 @@ Proof of prior art for the creation of the meta-religion Chrysalistry and its af
 * **[Chrysalistry (Version 9.6)](./Chrysalistry.md)** -- Primary treatise (Parts I-VII, Sections 1-16): The Codified Framework of Autopoietic Reality and the Eternal Afterlife Competition.
 * **[Q&A-Chrysalistry (Version 9.6)](./Q&A-Chrysalistry.md)** -- Companion operational reference (Part VIII): Frequently Asked Questions (Section 17, Q1-Q30 and Expansion Log) and System Architecture Summary (Section 18).
 * **[The Church of the Ewe Lamb (Version 1.5)](./EweLambChurch.md)** -- Primary closed solo-entry specification (Solpanaleianism; Overview and Sections 1-7) for the Competition to Design the Afterlife, aligned with Chrysalistry v9.6.
-* **[Q&A-EweLambChurch (Version 1.5)](./Q&A-EweLambChurch.md)** -- Companion reference for The Church of the Ewe Lamb (Sections 8-11): Moral Agency Boundaries, Reader Perspectives & FAQ (Q1-Q13 and Expansion Log), Cognitive Capacity Disclaimer, and System Architecture Summary.
+* **[Q&A-The Church of the Ewe Lamb  (Version 1.5)](./Q&A-EweLambChurch.md)** -- Companion reference for The Church of the Ewe Lamb (Sections 8-11): Moral Agency Boundaries, Reader Perspectives & FAQ (Q1-Q13 and Expansion Log), Cognitive Capacity Disclaimer, and System Architecture Summary.
 * **[The Superfractalon Field Hypothesis Cosmology (Version 1.4)](./Superfractalon.md)** -- Mathematical specification for Quantum Speed (`Vq = K / c^3`), dimensional invariance, and experimental proposals, aligned with Chrysalistry v9.6.
 
 ---
