@@ -5,7 +5,7 @@
 
 # Chrysalistry: Frequently Asked Questions and System Architecture Summary
 
-[HOME](./index.html) | [README](./README.md) | [Chrysalistry](./Chrysalistry.md) | [The Church of the Ewe Lamb](./EweLambChurch.md) | [The Superfractalon Field Hypothesis Cosmology](./Superfractalon.md)
+[HOME](./index.html) | [README](./README.md) | [Chrysalistry](./Chrysalistry.md) | [The Church of the Ewe Lamb](./EweLambChurch.md) | [Q&A-EweLambChurch](./Q&A-EweLambChurch.md) | [The Superfractalon Field Hypothesis Cosmology](./Superfractalon.md)
 
 ## Table of Contents
 
