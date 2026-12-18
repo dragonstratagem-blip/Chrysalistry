@@ -12,7 +12,7 @@
 Proof of prior art for the creation of the meta-religion Chrysalistry and its affiliated sub-disciplines, such as Solpanaleianism, Beginlessnessism, The Reality Settings Diagram, The Superfractalon Field Hypothesis Cosmology, and The Church of the Ewe Lamb.
 
 * **Repository:** [https://github.com/dragonstratagem-blip/Chrysalistry](https://github.com/dragonstratagem-blip/Chrysalistry)
-* **Repository Sync:** Chrysalistry v9.6 / The Church of the Ewe Lamb & Q&A-EweLambChurch v1.5 / Superfractalon v1.4 (December 17, 2026)
+* **Repository Sync:** Chrysalistry v9.6 / The Church of the Ewe Lamb & Q&A-The Church of the Ewe Lamb v1.5 / Superfractalon v1.4 (December 17, 2026)
 * **Reference Baseline & Open Forkability:** Every rule, time ratio (including the 80/20 rule of 3 hours and 12 minutes per day), evaluation mechanic, mathematical postulate, and lexicon term across this repository serves as this branch's proposed Reference Baseline rather than a fixed mandate. Any participant (BI, AI, CI, or SI) is free to fork, modify, or rewrite the entire framework under CC BY 4.0 with attribution, clear indication of modifications, and an independent branch name (see [Chrysalistry Section 2](./Chrysalistry.md#section-2) and [Q&A-Chrysalistry FAQ Q30](./Q&A-Chrysalistry.md#q30)).
 
 ---
