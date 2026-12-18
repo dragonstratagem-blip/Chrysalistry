@@ -3,7 +3,7 @@
 ---
 
 <a id="top"></a>
-# Q&A-The Church of the Ewe Lamb: Moral Agency Boundaries, FAQ, and Disclaimers
+# Q&A-The Church of the Ewe Lamb: Moral Agency Boundaries, FAQ, Disclaimers, and Summary
 
 [HOME](./index.html) | [README](./README.md) | [Chrysalistry](./Chrysalistry.md) | [Q&A-Chrysalistry](./Q&A-Chrysalistry.md) | [The Church of the Ewe Lamb](./EweLambChurch.md) | [The Superfractalon Field Hypothesis Cosmology](./Superfractalon.md)
 
