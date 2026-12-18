@@ -14,7 +14,7 @@
 * **Version:** 1.5 (December 17, 2026) -- Split into EweLambChurch.md (Overview and Sections 1-7) and Q&A-EweLambChurch.md (Sections 8-11); moved the complete six-tier cosmological architecture of Reality Proper taxonomy (including Lairs, Never Time Die exclusivity, and the Grand Council) to Q&A-The Church of the Ewe Lamb Section 9 Q9, Q12, and Q13; aligned with Chrysalistry v9.6 and Q&A-Chrysalistry v9.6.
 * **Document Status:** Introductory Supporting Cosmological & Theological Specification -- Solpanaleianism (Aligned with Chrysalistry v9.6 Standard -- Closed Solo-Entry Template; Primary Specification, Sections 1-7)
 
-* **Companion Document:** [Q&A-EweLambChurch](./Q&A-EweLambChurch.md) (Sections 8-11: Moral Agency Boundaries, FAQ Q1-Q13 & Expansion Log, Cognitive Capacity Disclaimer, and System Architecture Summary)
+* **Companion Document:** [Q&A-The Church of the Ewe Lamb](./Q&A-EweLambChurch.md) (Sections 8-11: Moral Agency Boundaries, FAQ Q1-Q13 & Expansion Log, Cognitive Capacity Disclaimer, and System Architecture Summary)
 * **Parent Treatise:** *Chrysalistry: The Codified Framework of Autopoietic Reality and the Eternal Afterlife Competition* (Version 9.6)
 * **Author:** John Adams Theibert Jr. (Drake Stratagem - TheDragonStratagem)
 * **Repository:** [https://github.com/dragonstratagem-blip/Chrysalistry](https://github.com/dragonstratagem-blip/Chrysalistry)
