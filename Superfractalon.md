@@ -5,7 +5,7 @@
 
 # The Superfractalon Field Hypothesis Cosmology (SFHC): Mathematical Specification
 
-[HOME](./index.html) | [README](./README.md) | [Chrysalistry](./Chrysalistry.md) | [Q&A-Chrysalistry](./Q&A-Chrysalistry.md) | [The Church of the Ewe Lamb](./EweLambChurch.md) | [Q&A-EweLambChurch](./Q&A-EweLambChurch.md)
+[HOME](./index.html) | [README](./README.md) | [Chrysalistry](./Chrysalistry.md) | [Q&A-Chrysalistry](./Q&A-Chrysalistry.md) | [The Church of the Ewe Lamb](./EweLambChurch.md) | [Q&A-The Church of The Ewe Lamb](./Q&A-EweLambChurch.md)
 
 * **Document Version:** 1.4 (December 16, 2026 -- Aligned with Chrysalistry v9.6 and Q&A-Chrysalistry v9.6; added Reference Baseline forkability clarification under CC BY 4.0 and synced version cross-references)
 * **Parent Treatise:** Chrysalistry: The Codified Framework of Autopoietic Reality and the Eternal Afterlife Competition (Version 9.6)
